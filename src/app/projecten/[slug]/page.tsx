@@ -158,6 +158,41 @@ export default async function ProjectPage(props: PageProps<"/projecten/[slug]">)
         </dl>
       </div>
 
+      {!!p.verhaal?.length && (
+        <section className="mt-24 md:mt-32">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">Het verhaal</h2>
+          <div className="mt-8 space-y-20 md:space-y-28">
+            {await Promise.all(
+              p.verhaal.map(async (h, k) => (
+                <div key={h.kop} className="grid gap-8 md:grid-cols-[1fr_1.35fr] md:gap-14">
+                  <div className="md:sticky md:top-32 md:self-start">
+                    <span className="font-display text-6xl leading-none text-accent md:text-7xl">{String(k + 1).padStart(2, "0")}</span>
+                    <h3 className="font-display mt-3 text-4xl leading-[0.95] md:text-5xl">{h.kop}</h3>
+                    <div className="mt-5 space-y-4 text-lg leading-relaxed text-fg/80">
+                      {h.tekst.split(/\n\n+/).map((para, i) => (
+                        <p key={i}>{para}</p>
+                      ))}
+                    </div>
+                  </div>
+                  {!!h.photos?.length && <PhotoGallery photos={h.photos} sizes={await photoSizes(h.photos)} alt={`${p.title} — ${h.kop.toLowerCase()}`} />}
+                </div>
+              ))
+            )}
+          </div>
+        </section>
+      )}
+
+      {p.uitgelicht && (
+        <section className="mt-24 overflow-hidden rounded-3xl bg-accent px-7 py-12 text-white md:mt-32 md:px-14 md:py-16">
+          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-white/75">Voor vakbedrijven</p>
+          <h2 className="font-display mt-4 max-w-3xl text-5xl leading-[0.95] md:text-7xl">{p.uitgelicht.kop}</h2>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/90 md:text-xl">{p.uitgelicht.tekst}</p>
+          <Link href="/#contact" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-accent transition-transform duration-300 hover:scale-105">
+            {p.uitgelicht.knop ?? "Neem contact op"} →
+          </Link>
+        </section>
+      )}
+
       {!!p.photos?.length && (
         <section className="mt-16">
           <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">{p.photosLabel ?? (!p.video && p.roles.includes("Fotografie") ? "Foto's" : "Behind the scenes")}</h2>

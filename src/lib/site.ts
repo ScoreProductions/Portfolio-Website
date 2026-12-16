@@ -35,6 +35,10 @@ export type Project = {
   binnenkort?: string;
   /** Leave out of the homepage teaser ("Geselecteerd werk"); still shown on /projecten, in filters and in "Meest recent". */
   nietOpHome?: boolean;
+  /** Story on the project page, told in chapters: heading, text and the photos that go with it. */
+  verhaal?: { kop: string; tekst: string; photos?: string[] }[];
+  /** Highlighted call-out on the project page, aimed at businesses like this client. */
+  uitgelicht?: { kop: string; tekst: string; knop?: string };
 };
 
 export type ProjectItem = Partial<Pick<Project, "video" | "preview" | "thumbnail" | "functie" | "description" | "jaar" | "vertical" | "previewStart" | "binnenkort">> & { title: string };
