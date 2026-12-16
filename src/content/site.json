@@ -118,8 +118,8 @@
           "kop": "De vraag achter de vraag",
           "tekst": "Het begon met een vraag om één video. In het gesprek met eigenaar Mike bleek het om iets groters te gaan: laten zien waar Het Vloerenhof nu staat. Wat ze kunnen, en wie er nu werken.\n\nDus schreef ik een concept waarin video, foto en social samen dat verhaal vertellen. Zo houden ze niet één losse video over, maar materiaal om maandenlang mee te posten.",
           "photos": [
-            "/images/vloerenhof/showroom-gevel.jpg",
-            "/images/vloerenhof/showroom-kantoor.jpg"
+            "/images/vloerenhof/proces-zakken.jpg",
+            "/images/vloerenhof/showroom-gevel.jpg"
           ]
         },
         {
@@ -127,7 +127,6 @@
           "tekst": "Vier dagen liep ik mee op de bouwplaats. Van een kale betonvloer tot de laatste coatinglaag: egaliseren, mengen, gieten, uitstrijken en afwerken.\n\nIk was er steeds een paar uur, precies op de momenten dat er iets gebeurde. Zo zie je niet alleen wát ze doen, maar ook hoe zorgvuldig ze werken.",
           "photos": [
             "/images/vloerenhof/proces-gieten.jpg",
-            "/images/vloerenhof/proces-zakken.jpg",
             "/images/vloerenhof/proces-mengen.jpg",
             "/images/vloerenhof/proces-spaan.jpg",
             "/images/vloerenhof/proces-coating.jpg",
@@ -138,6 +137,7 @@
           "kop": "De mensen en de winkel",
           "tekst": "Een vakbedrijf, dat zijn de mensen. Daarom fotografeerde ik ook het team en de showroom: aan het werk, aan de telefoon met een klant, bij de bus.\n\nBeeld dat ze direct kunnen gebruiken op hun website en socials, in plaats van stockfoto's of oude plaatjes.",
           "photos": [
+            "/images/vloerenhof/showroom-kantoor.jpg",
             "/images/vloerenhof/showroom.jpg",
             "/images/vloerenhof/showroom-telefoon.jpg",
             "/images/vloerenhof/team-bus.jpg",
@@ -168,7 +168,8 @@
         "/images/vloerenhof/resultaat-pvc.jpg",
         "/images/vloerenhof/bus.jpg",
         "/images/vloerenhof/bus-veld.jpg"
-      ]
+      ],
+      "nietOpHome": true
     },
     {
       "title": "Channely",
@@ -917,5 +918,24 @@
     "Te Land, ter Zee en in de Lucht",
     "Dubbel Leven",
     "Zweren Zweten Zwoegen"
-  ]
+  ],
+  "highlight": {
+    "project": "Het Vloerenhof",
+    "label": "Uitgelicht · voor vakbedrijven",
+    "title": "Het Vloerenhof",
+    "text": "Het Vloerenhof vroeg om één bedrijfsvideo. Het werd een compleet pakket: ik liep vier dagen mee op de bouwplaats en legde het hele vloerenproces vast, van kale betonvloer tot de laatste coatinglaag.\n\nDaar kwamen een bedrijfsvideo, vier korte social video's en een flinke set foto's uit. Zo hebben ze weer content die laat zien wie ze nu zijn. Ben jij ook een vakbedrijf? Dan kan ik dat voor jou ook.",
+    "photos": [
+      "/images/vloerenhof/proces-gieten.jpg",
+      "/images/vloerenhof/proces-zakken.jpg",
+      "/images/vloerenhof/resultaat-raam.jpg",
+      "/images/vloerenhof/showroom.jpg"
+    ],
+    "facts": [
+      "4 draaidagen",
+      "Bedrijfsvideo",
+      "4 social video's",
+      "Fotografie"
+    ],
+    "knop": "Plan een kennismaking"
+  }
 }
