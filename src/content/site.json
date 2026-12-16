@@ -81,36 +81,36 @@
         "Fotografie"
       ],
       "functie": "Concept, productie, camera, montage & fotografie",
-      "description": "Het Vloerenhof is specialist in giet- en PVC-vloeren, met een eigen showroom vol stalen, kleuren en materialen. Ze vroegen om een nieuwe bedrijfsvideo die stap voor stap laat zien hoe een gietvloer wordt gelegd.\n\nToen ik doorvroeg, bleek er meer te spelen: ze hadden lang niets gepost en hun online content liep achter op wie ze nu zijn. Eén video lost dat niet op. Daarom maakte ik een pakket van een bedrijfsvideo, korte social video's en fotografie, allemaal uit dezelfde draaidagen. Concept, productie, filmen, montage en foto's: alles in eigen hand.",
-      "video": "",
+      "description": "Het Vloerenhof is specialist in giet- en PVC-vloeren, met een eigen showroom vol stalen, kleuren en materialen. Ze vroegen om een nieuwe bedrijfsvideo die stap voor stap laat zien hoe een gietvloer wordt gelegd.\n\nToen ik doorvroeg, bleek er meer te spelen: ze hadden lang niets gepost en hun online content liep achter op wie ze nu zijn. Eén video lost dat niet op. Daarom maakte ik een pakket van vijf video's en fotografie, allemaal uit dezelfde draaidagen. Concept, productie, filmen, montage en foto's: alles in eigen hand.",
+      "video": "https://youtu.be/sPG8fLijqyA",
       "preview": "",
       "thumbnail": "/images/vloerenhof/proces-gieten.jpg",
       "jaar": "2026",
       "items": [
         {
-          "title": "Bedrijfsvideo",
-          "video": "",
-          "thumbnail": "/images/vloerenhof/proces-gieten.jpg"
+          "title": "Algemene video · headervideo",
+          "video": "https://youtu.be/sPG8fLijqyA",
+          "thumbnail": ""
         },
         {
-          "title": "Wie we zijn",
-          "video": "",
-          "thumbnail": "/images/vloerenhof/team-bus.jpg"
+          "title": "Interviews",
+          "video": "https://youtu.be/HeNWXbi9XBE",
+          "thumbnail": ""
         },
         {
-          "title": "15 seconden aan het werk",
-          "video": "",
-          "thumbnail": "/images/vloerenhof/proces-mengen.jpg"
+          "title": "Werkzaamheden",
+          "video": "https://youtu.be/5MVjDV3SVjI",
+          "thumbnail": ""
         },
         {
           "title": "Voor en na",
-          "video": "",
-          "thumbnail": "/images/vloerenhof/resultaat-raam.jpg"
+          "video": "https://youtu.be/7qRYps61LNM",
+          "thumbnail": ""
         },
         {
-          "title": "De mensen achter de vloer",
-          "video": "",
-          "thumbnail": "/images/vloerenhof/showroom-kantoor.jpg"
+          "title": "Social ad",
+          "video": "https://youtube.com/shorts/rHssuvMVlWQ",
+          "thumbnail": ""
         }
       ],
       "verhaal": [
@@ -146,7 +146,7 @@
         },
         {
           "kop": "Het resultaat",
-          "tekst": "Een bedrijfsvideo, vier korte video's voor social media en een flinke set foto's. Allemaal uit dezelfde draaidagen, dus zonder dat er voor elk onderdeel een aparte productie nodig was.\n\nHet Vloerenhof heeft weer content die laat zien wie ze nu zijn.",
+          "tekst": "Vijf video's en een flinke set foto's. De algemene video gebruiken ze vooral als headervideo op hun website. Daarnaast een video met interviews, een over de werkzaamheden, een voor-en-na-video en een social ad.\n\nAlles kwam uit dezelfde draaidagen, dus er was voor geen enkel onderdeel een aparte productie nodig. Het Vloerenhof heeft weer content die laat zien wie ze nu zijn.",
           "photos": [
             "/images/vloerenhof/resultaat-raam.jpg",
             "/images/vloerenhof/resultaat-glans.jpg"
@@ -923,7 +923,7 @@
     "project": "Het Vloerenhof",
     "label": "Uitgelicht · voor vakbedrijven",
     "title": "Het Vloerenhof",
-    "text": "Het Vloerenhof vroeg om één bedrijfsvideo. Het werd een compleet pakket: ik liep vier dagen mee op de bouwplaats en legde het hele vloerenproces vast, van kale betonvloer tot de laatste coatinglaag.\n\nDaar kwamen een bedrijfsvideo, vier korte social video's en een flinke set foto's uit. Zo hebben ze weer content die laat zien wie ze nu zijn. Ben jij ook een vakbedrijf? Dan kan ik dat voor jou ook.",
+    "text": "Het Vloerenhof vroeg om één bedrijfsvideo. Het werd een compleet pakket: ik liep vier dagen mee op de bouwplaats en legde het hele vloerenproces vast, van kale betonvloer tot de laatste coatinglaag.\n\nDaar kwamen vijf video's en een flinke set foto's uit, waaronder de headervideo van hun website. Zo hebben ze weer content die laat zien wie ze nu zijn. Ben jij ook een vakbedrijf? Dan kan ik dat voor jou ook.",
     "photos": [
       "/images/vloerenhof/proces-gieten.jpg",
       "/images/vloerenhof/proces-zakken.jpg",
@@ -932,8 +932,8 @@
     ],
     "facts": [
       "4 draaidagen",
-      "Bedrijfsvideo",
-      "4 social video's",
+      "Headervideo website",
+      "5 video's",
       "Fotografie"
     ],
     "knop": "Plan een kennismaking"
