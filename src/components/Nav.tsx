@@ -34,9 +34,15 @@ function NavBar({ pathname }: { pathname: string }) {
   const planRef = useRef<HTMLDivElement>(null);
   const [onHero, setOnHero] = useState(home || pathname === "/projecten");
   const [active, setActive] = useState(home ? "home" : pathname.startsWith("/projecten") ? "portfolio" : "");
+  // The red "Uitgelicht" block runs behind the header; the call button turns white there so it stays visible.
+  const [onSpotlight, setOnSpotlight] = useState(false);
   const { scrollY } = useScroll();
 
-  useMotionValueEvent(scrollY, "change", (v) => setOnHero(v < heroUntil(window.innerHeight)));
+  useMotionValueEvent(scrollY, "change", (v) => {
+    setOnHero(v < heroUntil(window.innerHeight));
+    const r = document.getElementById("uitgelicht")?.getBoundingClientRect();
+    setOnSpotlight(!!r && r.top < 50 && r.bottom > 50);
+  });
 
   useEffect(() => {
     if (!home) return;
@@ -71,7 +77,7 @@ function NavBar({ pathname }: { pathname: string }) {
   useEffect(() => () => lockScroll(false), []);
 
   const light = onHero || open;
-  const onRed = !onHero && !open && active === "contact";
+  const onRed = !onHero && !open && (active === "contact" || onSpotlight);
 
   return (
     <>

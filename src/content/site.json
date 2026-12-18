@@ -25,18 +25,14 @@
         "sub": "Het Vloerenhof",
         "soort": "Bedrijven",
         "image": "/images/vloerenhof/proces-gieten.jpg",
-        "position": "35% 50%",
-        "video": "https://youtu.be/sPG8fLijqyA",
-        "start": 4
+        "position": "35% 50%"
       },
       {
         "title": "Social video",
         "sub": "Tastory",
         "soort": "Social",
         "image": "https://i.ytimg.com/vi/n7aMtF_wP40/oardefault.jpg",
-        "position": "50% 45%",
-        "video": "https://youtube.com/shorts/n7aMtF_wP40",
-        "start": 1
+        "position": "50% 45%"
       },
       {
         "title": "Documentaire & film",
@@ -44,25 +40,21 @@
         "soort": "Documentaire & film",
         "image": "https://i.ytimg.com/vi/NWDdLRMljeM/maxresdefault.jpg",
         "position": "22% 50%",
-        "letterbox": true,
-        "video": "https://youtu.be/NWDdLRMljeM",
-        "start": 30
+        "letterbox": true
       },
       {
         "title": "Fotografie",
         "sub": "Vibe Sound & Vision",
         "soort": "Fotografie",
         "image": "/images/vibe/5.jpg",
-        "position": "50% 20%",
-        "video": ""
+        "position": "50% 20%"
       },
       {
         "title": "Tv-⁠productie",
         "sub": "Te Land, ter Zee en in de Lucht",
         "soort": "TV",
         "image": "/images/bts/te-land-2.jpg",
-        "position": "50% 30%",
-        "video": ""
+        "position": "50% 30%"
       }
     ]
   },
@@ -468,7 +460,7 @@
       "description": "Gemaakt vanuit het Triple S-project van Saxion. De opdracht: het verhaal van de Joodse onderduikers in het Kippenhok in Enter bekendmaken bij een jongere doelgroep, want vooral de oudere generatie kent het.\n\nMijn idee was om er een documentaire van te maken, waarin overlevenden en mensen die de onderduikers kenden zelf het verhaal vertellen. Ook de regie, de camera, de interviewsetting en de volledige montage deed ik zelf.",
       "video": "https://youtu.be/vFqGCO9bEPI",
       "preview": "",
-      "thumbnail": ""
+      "thumbnail": "/images/work/het-kippenhok.jpg"
     },
     {
       "title": "Dames in de Dop",
