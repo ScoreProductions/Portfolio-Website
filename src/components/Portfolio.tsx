@@ -3,17 +3,17 @@
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useRef, useState, type ReactNode } from "react";
-import { brandLogo, clientLogo, isVertical, projectVariant, site, slugify, youtubePreviewUrl, youtubeThumb, type Project } from "@/lib/site";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { brandLogo, clientLogo, isVertical, projectVariant, FILTER_EVENT, site, slugify, soorten, youtubePreviewUrl, youtubeThumb, type Project } from "@/lib/site";
 import { Corners, PlayButton } from "./Frame";
 import SectionHeader from "./SectionHeader";
 import VideoModal, { type ModalContent } from "./VideoModal";
 
-const filters = ["Alles", "TV", ...site.roles, "Fotografie"];
+const filters = ["Alles", ...soorten];
 const sorts = ["Aanbevolen", "Meest recent"] as const;
 // Position of each project in the "most recent first" order (unknown projects go last).
 const recentRank = new Map(site.recent.map((t, i) => [t, i]));
-const VISIBLE = 6;
+const VISIBLE = 9;
 
 /** Bento rhythm per group of 6: big + 2 stacked, then 3 in a row; big flips side every other group. */
 function layout(i: number) {
@@ -30,7 +30,7 @@ export function ProjectCard({
   onOpen,
   className = "",
 }: {
-  project: Pick<Project, "title" | "brand" | "video" | "preview" | "thumbnail" | "jaar" | "vertical" | "previewStart" | "subtitle" | "binnenkort"> & { functie?: string };
+  project: Pick<Project, "title" | "brand" | "video" | "preview" | "thumbnail" | "jaar" | "vertical" | "previewStart" | "subtitle" | "binnenkort" | "items"> & { functie?: string };
   big?: boolean;
   wide?: boolean;
   onOpen: () => void;
@@ -95,7 +95,7 @@ export function ProjectCard({
         <p className={`mt-2 font-semibold leading-[1.05] sm:mt-3 tracking-tight ${big ? "text-2xl sm:text-3xl md:text-5xl" : "text-base sm:text-xl md:text-2xl"}`}>{project.title}</p>
         {project.subtitle && <p className="mt-1 text-sm font-medium text-white/85">{project.subtitle}</p>}
         {project.functie && (
-          <p className="mt-1 max-h-0 overflow-hidden text-sm text-white/75 opacity-0 transition-all duration-500 group-hover:max-h-8 group-hover:opacity-100">{[project.functie, project.jaar].filter(Boolean).join(" · ")}</p>
+          <p className={`mt-1 text-xs text-white/80 sm:line-clamp-1 md:text-sm ${big ? "line-clamp-1" : "hidden"} ${(project.items?.length ?? 0) > 1 ? "pr-24 md:pr-28" : ""}`}>{[project.functie, project.jaar].filter(Boolean).join(" · ")}</p>
         )}
       </div>
     </button>
@@ -294,6 +294,12 @@ export default function Portfolio({ full = false }: { full?: boolean }) {
   const [open, setOpen] = useState<Project | null>(null);
   const [variants, setVariants] = useState<Record<string, number>>({});
   const close = useCallback(() => setOpen(null), []);
+  // The panels in "Wat ik maak" jump here with the matching filter already on.
+  useEffect(() => {
+    const onFilter = (e: Event) => setFilter((e as CustomEvent<string>).detail);
+    window.addEventListener(FILTER_EVENT, onFilter);
+    return () => window.removeEventListener(FILTER_EVENT, onFilter);
+  }, []);
   const variantOf = (p: Project) => variants[p.title] ?? 0;
   const setVariant = (p: Project, n: number) => setVariants((v) => ({ ...v, [p.title]: n }));
   const ordered =
@@ -303,9 +309,7 @@ export default function Portfolio({ full = false }: { full?: boolean }) {
       ? full
         ? ordered
         : ordered.filter((p) => !p.nietOpHome)
-      : filter === "TV"
-        ? ordered.filter((p) => p.tv)
-        : ordered.filter((p) => p.roles.includes(filter));
+      : ordered.filter((p) => p.soort.includes(filter));
   // Prev/next in the modal walks through the projects currently visible under the active filter.
   const modal: ModalContent | null = open
     ? (() => {
@@ -317,7 +321,7 @@ export default function Portfolio({ full = false }: { full?: boolean }) {
         };
       })()
     : null;
-  // On the homepage "Alles" shows a teaser; a role filter (or the projects page) shows every match.
+  // On the homepage "Alles" shows a teaser; a filter (or the projects page) shows every match.
   const limit = full || filter !== "Alles" ? shown.length : VISIBLE;
   const first = shown.slice(0, limit);
   const more = site.projects.length - first.length;
@@ -333,7 +337,7 @@ export default function Portfolio({ full = false }: { full?: boolean }) {
               layout
               className={
                 isVertical(p)
-                  ? "aspect-[9/16] md:row-span-3 md:aspect-auto"
+                  ? `${i % 6 === 5 ? "col-span-2 aspect-[4/5] md:col-span-1" : "aspect-[9/16]"} md:row-span-3 md:aspect-auto`
                   : `${i % 6 === 0 ? "col-span-2 aspect-video" : i % 6 === 5 ? "col-span-2 aspect-video md:col-span-1" : "aspect-[4/5] sm:aspect-video"} md:aspect-auto ${layout(i)}`
               }
               initial={{ opacity: 0, y: 40, scale: 0.96 }}

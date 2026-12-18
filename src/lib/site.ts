@@ -4,6 +4,8 @@ export type Project = {
   title: string;
   brand: string;
   roles: string[];
+  /** Kind of work, used by the portfolio filter (see `soorten`). */
+  soort: string[];
   functie: string;
   description: string;
   video: string;
@@ -53,6 +55,12 @@ export function projectVariant(p: Project, n: number): Project & { subtitle?: st
 }
 
 export const site = content as Omit<typeof content, "projects" | "recent"> & { projects: Project[]; recent: string[] };
+
+/** Portfolio filters: what a client is looking for, instead of Max' role. */
+export const soorten = ["Bedrijven", "Social", "Documentaire & film", "Fotografie", "TV"];
+
+/** Event that lets other sections (the panels in "Wat ik maak") set the portfolio filter. */
+export const FILTER_EVENT = "portfolio-filter";
 
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ??
@@ -121,8 +129,11 @@ export function isVertical(p: Pick<Project, "video" | "vertical">) {
   return p.vertical ?? /youtube\.com\/shorts\//.test(p.video);
 }
 
+/** Shorts for which YouTube never made the default portrait thumbnail; these use another still from the video. */
+const shortsThumb: Record<string, string> = { bPTN79KO9l8: "oar3" };
+
 export function youtubeThumb(url: string) {
   const yt = url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);
-  if (yt && /youtube\.com\/shorts\//.test(url)) return `https://i.ytimg.com/vi/${yt[1]}/oardefault.jpg`;
+  if (yt && /youtube\.com\/shorts\//.test(url)) return `https://i.ytimg.com/vi/${yt[1]}/${shortsThumb[yt[1]] ?? "oardefault"}.jpg`;
   return yt ? `https://i.ytimg.com/vi/${yt[1]}/maxresdefault.jpg` : null;
 }

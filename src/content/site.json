@@ -15,50 +15,56 @@
     "Creative"
   ],
   "services": {
-    "title": "Wat we doen",
+    "label": "Wat ik maak",
+    "title": "Video en foto",
+    "accent": "met een verhaal",
+    "intro": "Ik ben Max, videograaf en fotograaf uit Enschede. Van het eerste idee tot de laatste edit: we denken samen na en we maken het samen. Liever iets helemaal uit handen geven? Ook prima, dan pak ik het gewoon voor je op.",
     "items": [
       {
-        "title": "Concept",
-        "points": [
-          "Idee",
-          "Script",
-          "Storyboard"
-        ]
+        "title": "Bedrijfsfilm",
+        "sub": "Het Vloerenhof",
+        "soort": "Bedrijven",
+        "image": "/images/vloerenhof/proces-gieten.jpg",
+        "position": "35% 50%",
+        "video": "https://youtu.be/sPG8fLijqyA",
+        "start": 4
       },
       {
-        "title": "Productie",
-        "points": [
-          "Planning",
-          "Crew",
-          "Locaties"
-        ]
+        "title": "Social video",
+        "sub": "Tastory",
+        "soort": "Social",
+        "image": "https://i.ytimg.com/vi/n7aMtF_wP40/oardefault.jpg",
+        "position": "50% 45%",
+        "video": "https://youtube.com/shorts/n7aMtF_wP40",
+        "start": 1
       },
       {
-        "title": "Videografie",
-        "points": [
-          "Advertentie",
-          "Social media",
-          "Commercial"
-        ]
+        "title": "Documentaire & film",
+        "sub": "Dubbel Leven",
+        "soort": "Documentaire & film",
+        "image": "https://i.ytimg.com/vi/NWDdLRMljeM/maxresdefault.jpg",
+        "position": "22% 50%",
+        "letterbox": true,
+        "video": "https://youtu.be/NWDdLRMljeM",
+        "start": 30
       },
       {
         "title": "Fotografie",
-        "points": [
-          "Campagne",
-          "Portret",
-          "BTS"
-        ]
+        "sub": "Vibe Sound & Vision",
+        "soort": "Fotografie",
+        "image": "/images/vibe/5.jpg",
+        "position": "50% 20%",
+        "video": ""
       },
       {
-        "title": "Post-productie",
-        "points": [
-          "Montage",
-          "Kleur",
-          "Sound"
-        ]
+        "title": "Tv-⁠productie",
+        "sub": "Te Land, ter Zee en in de Lucht",
+        "soort": "TV",
+        "image": "/images/bts/te-land-2.jpg",
+        "position": "50% 30%",
+        "video": ""
       }
-    ],
-    "intro": "Ik neem je mee van het eerste idee tot de laatste edit. We denken samen na, we maken het samen, en bij elke stap kun je op me rekenen. Liever iets helemaal uit handen geven? Ook prima, dan pak ik het gewoon voor je op."
+    ]
   },
   "freelance": {
     "title": "Freelance",
@@ -67,7 +73,8 @@
       "Foto- / Videograaf",
       "Editor"
     ],
-    "intro": "Ook los in te huren als:"
+    "intro": "Ook los in te huren als:",
+    "tekst": "Productiehuis of bureau? Ik ben ook los in te huren als producer, foto- of videograaf en editor."
   },
   "projects": [
     {
@@ -78,6 +85,11 @@
         "Camera",
         "Editor",
         "Creative",
+        "Fotografie"
+      ],
+      "soort": [
+        "Bedrijven",
+        "Social",
         "Fotografie"
       ],
       "functie": "Concept, productie, camera, montage & fotografie",
@@ -178,6 +190,9 @@
         "Camera",
         "Editor"
       ],
+      "soort": [
+        "Social"
+      ],
       "functie": "Camera & edit",
       "description": "Een reeks advertenties voor Channely, een marketplace agency die e-commercemerken laat groeien op platforms als Bol en Amazon. De video's zijn bedoeld voor verschillende stappen in hun marketingfunnel.\n\nWe filmden alles in Valencia. Ik stond achter de camera en verzorgde daarna de montage van alle advertenties.",
       "video": "https://youtube.com/shorts/frb6c-4Kjpc",
@@ -219,6 +234,9 @@
       "roles": [
         "Producer"
       ],
+      "soort": [
+        "TV"
+      ],
       "functie": "Producer",
       "description": "Gewone Nederlanders, en in de VIPS-editie bekende Nederlanders, slaan op de vlucht voor een team ervaren jagers dat echte opsporingstechnieken inzet.\n\nIn 2024 was ik productieassistent: ik regelde props en locaties en was het aanspreekpunt voor de kandidaten. In de andere seizoenen ging ik als producer met de kandidaten mee op hun vlucht.",
       "video": "https://youtu.be/EtSmMOAORYs",
@@ -259,6 +277,9 @@
       "roles": [
         "Producer"
       ],
+      "soort": [
+        "TV"
+      ],
       "functie": "Producer (team Maan de Steenwinkel)",
       "description": "Team StukTV jaagt op bekende Nederlanders die met een voorsprong het land door vluchten.\n\nAls producer trok ik samen met Maan de Steenwinkel en de camera door het land tijdens de jacht.",
       "video": "https://youtu.be/RHAhQhA8cRI",
@@ -282,34 +303,13 @@
       ]
     },
     {
-      "title": "Dames in de Dop",
-      "brand": "Prime Video",
-      "roles": [
-        "Producer"
-      ],
-      "functie": "Productieassistent",
-      "description": "Negen eigenzinnige vrouwen krijgen een stoomcursus etiquette, stijl en omgangsvormen, gepresenteerd door Robbert Rodenburg.\n\nTijdens deze productie was ik productieassistent en stond ik de hele draaiperiode op de set. Mijn werkzaamheden: ondersteunen waar nodig, props regelen en alles oppakken wat er verder op zo'n set langskomt.",
-      "video": "https://youtu.be/39f6nPRB1DQ",
-      "preview": "",
-      "thumbnail": "/images/tv/dames-in-de-dop-s1.jpg",
-      "tv": true,
-      "jaar": "2024",
-      "timeline": [
-        {
-          "label": "Seizoen 1",
-          "date": "Productieassistent · 2024"
-        }
-      ],
-      "kijk": {
-        "label": "Prime Video",
-        "url": "https://www.primevideo.com/-/nl/detail/0TWRXZ5VTRHNLEF85M7O1D2E8Y"
-      }
-    },
-    {
       "title": "Te Land, ter Zee en in de Lucht",
       "brand": "RTL 4 · Videoland",
       "roles": [
         "Camera"
+      ],
+      "soort": [
+        "TV"
       ],
       "functie": "Camera",
       "description": "De klassieke spelshow is terug, dit keer in de Efteling: kandidaten stormen met zelfgebouwde voertuigen de helling af, op weg naar de bel.\n\nHier stond ik achter de camera voor de publieksshots en de slow motions van de kandidaten.",
@@ -334,10 +334,177 @@
       ]
     },
     {
+      "title": "Wilminktheater",
+      "brand": "Wilminktheater Enschede",
+      "roles": [
+        "Producer",
+        "Camera",
+        "Editor",
+        "Creative"
+      ],
+      "soort": [
+        "Social"
+      ],
+      "functie": "Concept, regie, camera & edit",
+      "description": "Verschillende stukken content om de verbouwing van het theater in de zomer van 2026 te promoten, bij de vaste (vaak oudere) bezoekers en bij een breder publiek.\n\nSamen met het theater werkte ik het idee, de setting en het script uit. Regie, camera en montage lagen daarna volledig bij mij.",
+      "video": "https://youtube.com/shorts/bPTN79KO9l8",
+      "preview": "",
+      "thumbnail": "",
+      "jaar": "2026",
+      "items": [
+        {
+          "title": "Foyer",
+          "video": "https://youtube.com/shorts/bPTN79KO9l8",
+          "thumbnail": ""
+        },
+        {
+          "title": "Kassa",
+          "video": "https://youtube.com/shorts/vTeto5j8gMU",
+          "thumbnail": ""
+        },
+        {
+          "title": "Garderobe",
+          "video": "https://youtube.com/shorts/6_vuOtIozDA",
+          "thumbnail": ""
+        },
+        {
+          "title": "Bars",
+          "video": "https://youtube.com/shorts/rIYLwg7KuXs",
+          "thumbnail": ""
+        }
+      ]
+    },
+    {
+      "title": "Tastory",
+      "brand": "Tastory",
+      "roles": [
+        "Producer",
+        "Camera",
+        "Editor",
+        "Creative"
+      ],
+      "soort": [
+        "Social"
+      ],
+      "functie": "Concept, regie, camera & edit",
+      "description": "Een langlopende samenwerking met het marketingteam van Tastory.\n\nMijn rol is breed: ik denk mee over de strategie, bedenk de concepten en verzorg de volledige productie, van regie en camera tot montage. Deze voxpop is één van de tientallen video's die we samen maakten.",
+      "video": "https://youtube.com/shorts/n7aMtF_wP40",
+      "preview": "",
+      "thumbnail": "",
+      "items": [
+        {
+          "title": "Voxpop",
+          "video": "https://youtube.com/shorts/n7aMtF_wP40",
+          "thumbnail": "",
+          "functie": "Concept, regie, camera & edit",
+          "description": "Een langlopende samenwerking met het marketingteam van Tastory.\n\nMijn rol is breed: ik denk mee over de strategie, bedenk de concepten en verzorg de volledige productie, van regie en camera tot montage. Deze voxpop is één van de tientallen video's die we samen maakten."
+        },
+        {
+          "title": "Taste Story",
+          "video": "https://youtu.be/MivEXBi26Lw",
+          "thumbnail": "",
+          "functie": "Concept, regie, camera & edit",
+          "description": "Een langlopende samenwerking met het marketingteam van Tastory. Taste Story is een format dat samen is bedacht: een restaurant op de kaart zetten en de volgers tegelijk laten kennismaken met de app.\n\nOok bij dit format deed ik de regie, de camera en de montage."
+        }
+      ]
+    },
+    {
+      "title": "Victoria '28",
+      "brand": "Victoria '28",
+      "roles": [
+        "Producer",
+        "Fotografie"
+      ],
+      "soort": [
+        "Fotografie"
+      ],
+      "functie": "Fotografie",
+      "description": "Voetbalclub Victoria '28 had nieuwe teamfoto's nodig.\n\nVan het fotograferen van elke speler tot de nabewerking: dit project heb ik van begin tot eind zelf opgepakt.",
+      "video": "",
+      "preview": "",
+      "thumbnail": "/images/victoria-28/1.jpg",
+      "photos": [
+        "/images/victoria-28/1.jpg",
+        "/images/victoria-28/2.jpg",
+        "/images/victoria-28/3.jpg",
+        "/images/victoria-28/4.jpg",
+        "/images/victoria-28/5.jpg",
+        "/images/victoria-28/6.jpg",
+        "/images/victoria-28/7.jpg",
+        "/images/victoria-28/8.jpg"
+      ],
+      "vertical": true
+    },
+    {
+      "title": "Dubbel Leven",
+      "brand": "Eigen werk",
+      "roles": [
+        "Producer",
+        "Editor",
+        "Creative"
+      ],
+      "soort": [
+        "Documentaire & film"
+      ],
+      "functie": "Script, regie, productie & montage",
+      "description": "Gemaakt tijdens een minor. Dertig studenten schreven een verhaal, waarvan de beste vier werden verfilmd. Dit is er één van, gebaseerd op de alzheimer van mijn inmiddels overleden opa. De film laat de wereld zien door de ogen van iemand die met alzheimer leeft: alles voelt anders en hij leeft eigenlijk in een andere realiteit, wat in de ontknoping samenkomt.\n\nHet script schreef ik samen met anderen. De regie en de volledige productie, inclusief de casting, lagen bij mij. De montage hebben we samen gedaan.",
+      "video": "https://youtu.be/NWDdLRMljeM",
+      "preview": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Het Kippenhok",
+      "brand": "Eigen werk",
+      "roles": [
+        "Producer",
+        "Camera",
+        "Editor",
+        "Creative"
+      ],
+      "soort": [
+        "Documentaire & film"
+      ],
+      "functie": "Regie, productie, camera & montage",
+      "description": "Gemaakt vanuit het Triple S-project van Saxion. De opdracht: het verhaal van de Joodse onderduikers in het Kippenhok in Enter bekendmaken bij een jongere doelgroep, want vooral de oudere generatie kent het.\n\nMijn idee was om er een documentaire van te maken, waarin overlevenden en mensen die de onderduikers kenden zelf het verhaal vertellen. Ook de regie, de camera, de interviewsetting en de volledige montage deed ik zelf.",
+      "video": "https://youtu.be/vFqGCO9bEPI",
+      "preview": "",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dames in de Dop",
+      "brand": "Prime Video",
+      "roles": [
+        "Producer"
+      ],
+      "soort": [
+        "TV"
+      ],
+      "functie": "Productieassistent",
+      "description": "Negen eigenzinnige vrouwen krijgen een stoomcursus etiquette, stijl en omgangsvormen, gepresenteerd door Robbert Rodenburg.\n\nTijdens deze productie was ik productieassistent en stond ik de hele draaiperiode op de set. Mijn werkzaamheden: ondersteunen waar nodig, props regelen en alles oppakken wat er verder op zo'n set langskomt.",
+      "video": "https://youtu.be/39f6nPRB1DQ",
+      "preview": "",
+      "thumbnail": "/images/tv/dames-in-de-dop-s1.jpg",
+      "tv": true,
+      "jaar": "2024",
+      "timeline": [
+        {
+          "label": "Seizoen 1",
+          "date": "Productieassistent · 2024"
+        }
+      ],
+      "kijk": {
+        "label": "Prime Video",
+        "url": "https://www.primevideo.com/-/nl/detail/0TWRXZ5VTRHNLEF85M7O1D2E8Y"
+      }
+    },
+    {
       "title": "Renee Rose",
       "brand": "Videoclip",
       "roles": [
         "Producer"
+      ],
+      "soort": [
+        "Documentaire & film"
       ],
       "functie": "Producer",
       "description": "Videoclip voor 'Liefde & Lust' van zangeres Renee Rose.\n\nDe productie lag bij mij. Vooraf alles regelen en voorbereiden, en op de draaidag zorgen dat het op de set soepel liep.",
@@ -351,6 +518,10 @@
       "brand": "Hout in de Tuin",
       "roles": [
         "Producer",
+        "Fotografie"
+      ],
+      "soort": [
+        "Bedrijven",
         "Fotografie"
       ],
       "functie": "Productie & BTS-fotografie",
@@ -381,108 +552,16 @@
       ]
     },
     {
-      "title": "Tastory",
-      "brand": "Tastory",
-      "roles": [
-        "Producer",
-        "Camera",
-        "Editor",
-        "Creative"
-      ],
-      "functie": "Concept, regie, camera & edit",
-      "description": "Een langlopende samenwerking met het marketingteam van Tastory.\n\nMijn rol is breed: ik denk mee over de strategie, bedenk de concepten en verzorg de volledige productie, van regie en camera tot montage. Deze voxpop is één van de tientallen video's die we samen maakten.",
-      "video": "https://youtube.com/shorts/n7aMtF_wP40",
-      "preview": "",
-      "thumbnail": "",
-      "items": [
-        {
-          "title": "Voxpop",
-          "video": "https://youtube.com/shorts/n7aMtF_wP40",
-          "thumbnail": "",
-          "functie": "Concept, regie, camera & edit",
-          "description": "Een langlopende samenwerking met het marketingteam van Tastory.\n\nMijn rol is breed: ik denk mee over de strategie, bedenk de concepten en verzorg de volledige productie, van regie en camera tot montage. Deze voxpop is één van de tientallen video's die we samen maakten."
-        },
-        {
-          "title": "Taste Story",
-          "video": "https://youtu.be/MivEXBi26Lw",
-          "thumbnail": "",
-          "functie": "Concept, regie, camera & edit",
-          "description": "Een langlopende samenwerking met het marketingteam van Tastory. Taste Story is een format dat samen is bedacht: een restaurant op de kaart zetten en de volgers tegelijk laten kennismaken met de app.\n\nOok bij dit format deed ik de regie, de camera en de montage."
-        }
-      ]
-    },
-    {
-      "title": "Wilminktheater",
-      "brand": "Wilminktheater Enschede",
-      "roles": [
-        "Producer",
-        "Camera",
-        "Editor",
-        "Creative"
-      ],
-      "functie": "Concept, regie, camera & edit",
-      "description": "Verschillende stukken content om de verbouwing van het theater in de zomer van 2026 te promoten, bij de vaste (vaak oudere) bezoekers en bij een breder publiek.\n\nSamen met het theater werkte ik het idee, de setting en het script uit. Regie, camera en montage lagen daarna volledig bij mij.",
-      "video": "https://youtube.com/shorts/bPTN79KO9l8",
-      "preview": "",
-      "thumbnail": "",
-      "jaar": "2026",
-      "items": [
-        {
-          "title": "Foyer",
-          "video": "https://youtube.com/shorts/bPTN79KO9l8",
-          "thumbnail": ""
-        },
-        {
-          "title": "Kassa",
-          "video": "https://youtube.com/shorts/vTeto5j8gMU",
-          "thumbnail": "",
-          "binnenkort": "2026-10-12"
-        },
-        {
-          "title": "Garderobe",
-          "video": "https://youtube.com/shorts/6_vuOtIozDA",
-          "thumbnail": "",
-          "binnenkort": "2026-10-19"
-        },
-        {
-          "title": "Bars",
-          "video": "https://youtube.com/shorts/rIYLwg7KuXs",
-          "thumbnail": "",
-          "binnenkort": "2026-10-26"
-        }
-      ]
-    },
-    {
-      "title": "Victoria '28",
-      "brand": "Victoria '28",
-      "roles": [
-        "Producer",
-        "Fotografie"
-      ],
-      "functie": "Fotografie",
-      "description": "Voetbalclub Victoria '28 had nieuwe teamfoto's nodig.\n\nVan het fotograferen van elke speler tot de nabewerking: dit project heb ik van begin tot eind zelf opgepakt.",
-      "video": "",
-      "preview": "",
-      "thumbnail": "/images/victoria-28/1.jpg",
-      "photos": [
-        "/images/victoria-28/1.jpg",
-        "/images/victoria-28/2.jpg",
-        "/images/victoria-28/3.jpg",
-        "/images/victoria-28/4.jpg",
-        "/images/victoria-28/5.jpg",
-        "/images/victoria-28/6.jpg",
-        "/images/victoria-28/7.jpg",
-        "/images/victoria-28/8.jpg"
-      ],
-      "vertical": true
-    },
-    {
       "title": "Vibe Sound & Vision",
       "brand": "Vibe Sound & Vision",
       "roles": [
         "Producer",
         "Camera",
         "Editor",
+        "Fotografie"
+      ],
+      "soort": [
+        "Social",
         "Fotografie"
       ],
       "functie": "Camera, edit & fotografie",
@@ -522,6 +601,9 @@
         "Producer",
         "Camera"
       ],
+      "soort": [
+        "Bedrijven"
+      ],
       "functie": "Productie",
       "description": "Campagnevideo rond de bekerfinale van 2025 in De Kuip, samen met Drukwerkdeal en State of Football. Alle meereizende supporters kregen een gratis shirt, en de video maakte die actie bekend.\n\nIk was verantwoordelijk voor de volledige productie, inclusief de interviews met oud-spelers van de club.",
       "video": "https://youtu.be/8e7TxQ9hZ2s",
@@ -557,65 +639,13 @@
       ]
     },
     {
-      "title": "Smaakverkenners",
-      "brand": "Smaakverkenners",
-      "roles": [
-        "Producer"
-      ],
-      "functie": "Producer",
-      "description": "Aankondiging van Smaakverkenners op Vlieland: de eerste keer dat de tour naar een eiland ging. De video moest die grote stap en het enthousiasme eromheen voelbaar maken.\n\nVoor deze productie was ik producer, in samenwerking met Frameworks.",
-      "video": "https://youtube.com/shorts/imj4M-c2jQQ",
-      "preview": "",
-      "thumbnail": "",
-      "via": "Frameworks Productions",
-      "items": [
-        {
-          "title": "Lancering Vlieland",
-          "video": "https://youtube.com/shorts/imj4M-c2jQQ",
-          "thumbnail": "",
-          "functie": "Producer",
-          "description": "Aankondiging van Smaakverkenners op Vlieland: de eerste keer dat de tour naar een eiland ging. De video moest die grote stap en het enthousiasme eromheen voelbaar maken.\n\nVoor deze productie was ik producer, in samenwerking met Frameworks."
-        },
-        {
-          "title": "UGC op Vlieland",
-          "functie": "Producer",
-          "video": "",
-          "thumbnail": "",
-          "description": "Gescripte video die eruitziet als user-generated content, maar is gefilmd met professionele apparatuur. Zo zien kijkers precies wat de Smaakverkenners-tour inhoudt en wat ze kunnen verwachten.\n\nVoor deze productie was ik producer, in samenwerking met Frameworks."
-        }
-      ],
-      "credits": [
-        {
-          "name": "Martijn Scheffers",
-          "role": "Executive producer"
-        },
-        {
-          "name": "Max Score",
-          "role": "Producer"
-        }
-      ]
-    },
-    {
-      "title": "Zweren Zweten Zwoegen",
-      "brand": "Eigen werk",
-      "roles": [
-        "Producer",
-        "Camera",
-        "Editor",
-        "Creative"
-      ],
-      "functie": "Concept, regie, productie & camera",
-      "description": "Een korte film die in één week van idee tot eindresultaat kwam, als opdracht vanuit Saxion.\n\nHet idee en de regie kwamen van mij. Daarnaast nam ik de productie en het camerawerk voor mijn rekening.",
-      "video": "https://youtu.be/iA3SGJ-37Z4",
-      "preview": "",
-      "thumbnail": "",
-      "subtitle": "One Week Film Project"
-    },
-    {
       "title": "KookGigant",
       "brand": "KookGigant",
       "roles": [
         "Producer"
+      ],
+      "soort": [
+        "Bedrijven"
       ],
       "functie": "Producer",
       "description": "Kerstactie van KookGigant: wie een box bestelde, maakte kans op een van de tien gouden tickets en meerdere andere prijzen. Deze video kondigde de actie aan en is geïnspireerd op de sfeer van Willy Wonka en de chocoladefabriek.\n\nAls producer regelde ik onder meer de props, de locaties en de figuratie, en stond ik zelf mee op de set.",
@@ -639,6 +669,9 @@
       "brand": "Brandeniers",
       "roles": [
         "Producer"
+      ],
+      "soort": [
+        "Bedrijven"
       ],
       "functie": "Productie & camera",
       "description": "Salesvideo voor Brandeniers, in samenwerking met Frameworks. De video wordt ingezet om nieuwe klanten te werven.\n\nMijn rol was producer. Ik zorgde onder meer voor de figuratie en de locaties.",
@@ -678,21 +711,7 @@
       ]
     },
     {
-      "title": "Dubbel Leven",
-      "brand": "Eigen werk",
-      "roles": [
-        "Producer",
-        "Editor",
-        "Creative"
-      ],
-      "functie": "Script, regie, productie & montage",
-      "description": "Gemaakt tijdens een minor. Dertig studenten schreven een verhaal, waarvan de beste vier werden verfilmd. Dit is er één van, gebaseerd op de alzheimer van mijn inmiddels overleden opa. De film laat de wereld zien door de ogen van iemand die met alzheimer leeft: alles voelt anders en hij leeft eigenlijk in een andere realiteit, wat in de ontknoping samenkomt.\n\nHet script schreef ik samen met anderen. De regie en de volledige productie, inclusief de casting, lagen bij mij. De montage hebben we samen gedaan.",
-      "video": "https://youtu.be/NWDdLRMljeM",
-      "preview": "",
-      "thumbnail": ""
-    },
-    {
-      "title": "Het Kippenhok",
+      "title": "Zweren Zweten Zwoegen",
       "brand": "Eigen werk",
       "roles": [
         "Producer",
@@ -700,11 +719,15 @@
         "Editor",
         "Creative"
       ],
-      "functie": "Regie, productie, camera & montage",
-      "description": "Gemaakt vanuit het Triple S-project van Saxion. De opdracht: het verhaal van de Joodse onderduikers in het Kippenhok in Enter bekendmaken bij een jongere doelgroep, want vooral de oudere generatie kent het.\n\nMijn idee was om er een documentaire van te maken, waarin overlevenden en mensen die de onderduikers kenden zelf het verhaal vertellen. Ook de regie, de camera, de interviewsetting en de volledige montage deed ik zelf.",
-      "video": "https://youtu.be/vFqGCO9bEPI",
+      "soort": [
+        "Documentaire & film"
+      ],
+      "functie": "Concept, regie, productie & camera",
+      "description": "Een korte film die in één week van idee tot eindresultaat kwam, als opdracht vanuit Saxion.\n\nHet idee en de regie kwamen van mij. Daarnaast nam ik de productie en het camerawerk voor mijn rekening.",
+      "video": "https://youtu.be/iA3SGJ-37Z4",
       "preview": "",
-      "thumbnail": ""
+      "thumbnail": "",
+      "subtitle": "One Week Film Project"
     }
   ],
   "clients": {
@@ -779,10 +802,6 @@
         "logo": "/logos/brandeniers.svg"
       },
       {
-        "name": "Smaakverkenners",
-        "logo": "/logos/smaakverkenners.png"
-      },
-      {
         "name": "Go Ahead Eagles",
         "logo": "/logos/go-ahead-eagles.svg"
       },
@@ -830,7 +849,7 @@
     "blocks": [
       {
         "title": "Wie ben ik",
-        "text": "Ik ben Max Score, eigenaar van Score Productions en woonachtig in Twente. Ik heb een achtergrond in Creative Business en drie jaar ervaring in videoproductie. Ik heb voor meerdere productiehuizen en televisieprogramma's gewerkt. Nu ligt de focus op eigen content en eigen creativiteit."
+        "text": "Ik ben Max Score, geboren en getogen in Enschede. Ik ging als producer mee op de vlucht met kandidaten van Hunted, en maakte een documentaire over de Joodse onderduikers in Enter. Verhalen van mensen, daar doe ik het voor. Of het nu een theater is, een vloerenbedrijf of een voetbalclub."
       },
       {
         "title": "Wat doe ik",
@@ -852,7 +871,7 @@
     "email": "max@scoreproductions.nl",
     "phone": "+31 6 57321544",
     "whatsapp": "31657321544",
-    "instagram": "https://www.instagram.com/max.score20/",
+    "instagram": "https://www.instagram.com/score.productions/",
     "linkedin": "https://www.linkedin.com/in/max-score/",
     "formKey": "ef189240-a773-44e9-97c8-a54b2ac090c2",
     "kvk": "99974304",
@@ -908,7 +927,6 @@
     "Het Jachtseizoen: Most Wanted",
     "Hunted (+ VIPS)",
     "KookGigant",
-    "Smaakverkenners",
     "Renee Rose",
     "Go Ahead Eagles",
     "Brandeniers",
@@ -921,21 +939,48 @@
   ],
   "highlight": {
     "project": "Het Vloerenhof",
-    "label": "Uitgelicht · voor vakbedrijven",
-    "title": "Het Vloerenhof",
-    "text": "Het Vloerenhof vroeg om één bedrijfsvideo. Het werd een compleet pakket: ik liep vier dagen mee op de bouwplaats en legde het hele vloerenproces vast, van kale betonvloer tot de laatste coatinglaag.\n\nDaar kwamen vijf video's en een flinke set foto's uit, waaronder de headervideo van hun website. Zo hebben ze weer content die laat zien wie ze nu zijn. Ben jij ook een vakbedrijf? Dan kan ik dat voor jou ook.",
-    "photos": [
-      "/images/vloerenhof/proces-gieten.jpg",
-      "/images/vloerenhof/proces-zakken.jpg",
-      "/images/vloerenhof/resultaat-raam.jpg",
-      "/images/vloerenhof/showroom.jpg"
-    ],
+    "label": "Uitgelicht",
+    "title": "Ze vroegen om één video.",
+    "accent": "Ze kregen dit.",
+    "text": "Het Vloerenhof wilde laten zien hoe een gietvloer wordt gelegd. In het gesprek met eigenaar Mike bleek er meer te spelen. Ik liep vier dagen mee en maakte een compleet pakket, waaronder de headervideo van hun website.",
+    "photo": "/images/vloerenhof/proces-zakken.jpg",
     "facts": [
-      "4 draaidagen",
-      "Headervideo website",
-      "5 video's",
-      "Fotografie"
+      {
+        "getal": "4",
+        "label": "draaidagen"
+      },
+      {
+        "getal": "5",
+        "label": "video's"
+      },
+      {
+        "getal": "20+",
+        "label": "foto's"
+      }
     ],
     "knop": "Plan een kennismaking"
+  },
+  "werkwijze": {
+    "label": "Werkwijze",
+    "title": "Zo gaat het",
+    "accent": "in z'n werk",
+    "stappen": [
+      {
+        "kop": "Kennismaken",
+        "tekst": "Een kwartier videobellen, of ik kom bij je langs. Ik wil vooral weten wat je verhaal is."
+      },
+      {
+        "kop": "Idee en planning",
+        "tekst": "Ik werk het concept en het script uit en regel de planning, zodat jij weet wat er wanneer gebeurt."
+      },
+      {
+        "kop": "Draaien",
+        "tekst": "Ik loop mee en leg vast wat er echt gebeurt. Nuchter, zonder grote crew."
+      },
+      {
+        "kop": "Eerste versie binnen 10 werkdagen",
+        "tekst": "Je geeft je feedback direct in de video. Twee feedbackrondes zitten erbij."
+      }
+    ]
   }
 }

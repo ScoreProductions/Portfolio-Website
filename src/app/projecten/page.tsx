@@ -28,7 +28,7 @@ export default function ProjectenPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-white/80">Portfolio</p>
           <h1 className="font-display mt-3 text-7xl leading-[0.9] md:text-[11rem]">Alle projecten</h1>
           <p className="mt-6 max-w-2xl text-lg text-white/85 md:text-xl">
-            Van tv-producties tot bedrijfsfilms en eigen werk. Filter op rol of klik op een project voor de video en het verhaal erachter.
+            Van tv-producties tot bedrijfsfilms en eigen werk. Filter op soort werk of klik op een project voor de video en het verhaal erachter.
           </p>
           <dl className="mt-10 flex flex-wrap gap-x-12 gap-y-4">
             {[

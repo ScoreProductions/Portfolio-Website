@@ -12,6 +12,7 @@ export default function SectionHeader({
   children,
   center = false,
   dark = false,
+  stacked = false,
 }: {
   label: string;
   title: string;
@@ -19,6 +20,8 @@ export default function SectionHeader({
   children?: ReactNode;
   center?: boolean;
   dark?: boolean;
+  /** Puts the red part on a line of its own. */
+  stacked?: boolean;
 }) {
   if (center) {
     return (
@@ -64,7 +67,7 @@ export default function SectionHeader({
       </motion.p>
       <h2 className="font-display mt-2 overflow-hidden text-6xl leading-[0.92] md:text-8xl">
         <motion.span className="block" initial={{ y: "100%" }} whileInView={{ y: "0%" }} viewport={{ once: true }} transition={{ duration: 1, delay: 0.1, ease }}>
-          {title} {accent && <span className="text-accent">{accent}</span>}
+          {title} {accent && <span className={`text-accent ${stacked ? "block" : ""}`}>{accent}</span>}
         </motion.span>
       </h2>
       {children}

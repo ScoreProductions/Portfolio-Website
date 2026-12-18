@@ -1,71 +1,67 @@
 import Image from "next/image";
 import Link from "next/link";
-import { site, slugify } from "@/lib/site";
+import { site, slugify, youtubeThumb } from "@/lib/site";
+import { Corners } from "./Frame";
 import { Reveal } from "./Reveal";
-import SectionHeader from "./SectionHeader";
 
-type HighlightContent = {
-  project: string;
-  label: string;
-  title: string;
-  accent?: string;
-  text: string;
-  photos: string[];
-  facts: string[];
-  knop?: string;
-};
-
-/** Homepage spotlight on one project (set in site.json → highlight), aimed at the kind of client it speaks to. */
+/** Homepage spotlight on one project (set in site.json → highlight): what the client asked for and everything they got. */
 export default function Highlight() {
-  const h = (site as unknown as { highlight?: HighlightContent }).highlight;
+  const h = site.highlight;
   const project = h && site.projects.find((p) => p.title === h.project);
   if (!h || !project) return null;
   const href = `/projecten/${slugify(project.title)}`;
-  const [main, ...rest] = h.photos;
 
   return (
-    <section id="uitgelicht" className="mx-auto max-w-[1500px] px-5 pb-16 md:px-10 md:pb-36">
-      <SectionHeader label={h.label} title={h.title} accent={h.accent} />
-      <div className="mt-10 grid gap-8 md:mt-16 md:grid-cols-[1.4fr_1fr] md:gap-14">
-        <Reveal>
-          <Link href={href} className="group block" data-cursor="Bekijk">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-line">
-              <Image src={main} alt={`${project.title} — uitgelicht project`} fill sizes="(min-width: 768px) 58vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-              <span className="absolute left-4 top-4 rounded-full bg-accent px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-white md:left-6 md:top-6">{project.brand}</span>
-            </div>
-          </Link>
-          {!!rest.length && (
-            <div className="mt-3 grid grid-cols-3 gap-3 md:mt-4 md:gap-4">
-              {rest.slice(0, 3).map((src) => (
-                <Link key={src} href={href} className="group relative aspect-square overflow-hidden rounded-2xl bg-line">
-                  <Image src={src} alt={`${project.title} — sfeerbeeld`} fill sizes="(min-width: 768px) 19vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                </Link>
-              ))}
-            </div>
-          )}
-        </Reveal>
-
-        <Reveal delay={0.1} className="flex flex-col justify-center">
-          <div className="space-y-5 text-lg leading-relaxed text-fg/80 md:text-xl">
-            {h.text.split(/\n\n+/).map((para, i) => (
-              <p key={i}>{para}</p>
-            ))}
-          </div>
-          <ul className="mt-8 flex flex-wrap gap-2">
+    <section id="uitgelicht" className="bg-accent text-white">
+      <div className="grid md:grid-cols-2">
+        <div className="relative aspect-[4/5] overflow-hidden md:aspect-auto md:min-h-[640px]">
+          <Image src={h.photo} alt={`Eigenaar Mike van ${project.title} aan het werk`} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_15%]" />
+          <Corners both />
+        </div>
+        <Reveal className="flex flex-col justify-center px-5 py-14 md:px-12 md:py-24 lg:px-20">
+          <p className="text-xs font-semibold uppercase tracking-[0.35em] text-white/90">
+            {h.label} · {project.title}
+          </p>
+          <h2 className="font-display mt-4 text-6xl leading-[0.92] md:text-7xl xl:text-8xl">
+            <span className="block">{h.title}</span>
+            <span className="block">{h.accent}</span>
+          </h2>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed md:text-xl">{h.text}</p>
+          <dl className="mt-8 flex flex-wrap gap-x-12 gap-y-5">
             {h.facts.map((f) => (
-              <li key={f} className="rounded-full border border-line px-4 py-2 text-sm font-medium">{f}</li>
+              <div key={f.label} className="flex flex-col-reverse">
+                <dt className="text-base">{f.label}</dt>
+                <dd className="font-display text-7xl leading-[0.9] md:text-8xl">{f.getal}</dd>
+              </div>
             ))}
-          </ul>
-          <div className="mt-10 flex flex-wrap items-center gap-4">
-            <Link href={href} className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-white transition-transform duration-300 hover:scale-105">
+          </dl>
+          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
+            <Link href={href} className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-accent transition-transform duration-300 hover:scale-105">
               Bekijk het hele verhaal →
             </Link>
-            <Link href="#contact" className="font-semibold text-fg underline-offset-4 hover:text-accent hover:underline">
-              {h.knop ?? "Plan een kennismaking"}
+            <Link href="#contact" className="font-semibold underline-offset-4 hover:underline">
+              {h.knop}
             </Link>
           </div>
         </Reveal>
       </div>
+
+      {!!project.items?.length && (
+        <ul className="grid grid-cols-2 gap-1 pt-1 md:grid-cols-5 md:gap-1.5 md:pt-1.5">
+          {project.items.map((it, i) => {
+            const thumb = it.thumbnail || (it.video && youtubeThumb(it.video));
+            return (
+              <li key={it.title} className={i === 0 ? "col-span-2 md:col-span-1" : ""}>
+                <Link href={href} className="group relative block aspect-video overflow-hidden bg-fg md:aspect-[4/3]" data-cursor="Bekijk">
+                  {thumb && <Image src={thumb} alt="" fill sizes="(min-width: 768px) 20vw, 50vw" className="object-cover object-[50%_35%] transition-transform duration-700 group-hover:scale-105" />}
+                  <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+                  <span className="absolute inset-x-4 bottom-3 text-sm font-semibold leading-tight md:text-base">{it.title}</span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
     </section>
   );
 }
