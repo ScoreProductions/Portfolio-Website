@@ -57,11 +57,11 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
     <section ref={root} className="mt-24 md:mt-32" aria-label={label}>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
         <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">{label}</h2>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex gap-1.5 md:gap-2">
           {dagen.map((d) => {
             const on = !overzicht && dagVan(slide) === d;
             return (
-              <button key={d} onClick={() => show(slides.findIndex((s) => dagVan(s) === d))} aria-pressed={on} className={`rounded-full border px-3.5 py-2 text-sm font-medium transition-colors duration-300 ${on ? "border-accent bg-accent text-white" : "border-line hover:border-fg"}`}>
+              <button key={d} onClick={() => show(slides.findIndex((s) => dagVan(s) === d))} aria-pressed={on} className={`whitespace-nowrap rounded-full border px-2.5 py-2 text-xs font-medium md:px-3.5 md:text-sm transition-colors duration-300 ${on ? "border-accent bg-accent text-white" : "border-line hover:border-fg"}`}>
                 {d}
               </button>
             );
@@ -71,7 +71,9 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
 
       <div className="mt-6 grid gap-3 md:grid-cols-[4fr_3fr] md:gap-5">
         <div className="relative aspect-square overflow-hidden rounded-3xl bg-[#eef1f3]">
-          <svg viewBox="0 0 1000 1000" aria-hidden className={`absolute inset-0 h-full w-full overflow-visible transition-transform ${ease}`} style={{ transformOrigin: "0 0", transform: `translate(${50 - (cam.s * cam.x) / 10}%, ${50 - (cam.s * cam.y) / 10}%) scale(${cam.s})` }}>
+          <svg viewBox="0 0 1000 1000" aria-hidden className="absolute inset-0 h-full w-full">
+            {/* The camera moves this group, so line widths stay the same while zooming. */}
+            <g className={`transition-transform ${ease}`} style={{ transformOrigin: "0 0", transform: `translate(${500 - cam.s * cam.x}px, ${500 - cam.s * cam.y}px) scale(${cam.s})` }}>
             {land}
             {haltes.slice(1).map((h, k) => {
               const a = punten[k];
@@ -82,6 +84,7 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
               const gehad = overzicht || k < slide.halte;
               return <path key={k} d={d} fill="none" vectorEffect="non-scaling-stroke" strokeWidth={gehad ? 3 : 2} strokeLinecap="round" strokeDasharray={h.vlucht ? "2 8" : undefined} className={`transition-[stroke] duration-700 ${gehad ? "stroke-accent" : "stroke-fg/25"}`} />;
             })}
+            </g>
           </svg>
           {haltes.map((h, k) => {
             if (!eerste[k]) return null;
