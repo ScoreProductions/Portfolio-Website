@@ -12,6 +12,8 @@ type Card = {
   project: string;
   label: string;
   title: string;
+  /** Second line of the title. */
+  accent?: string;
   text: string;
   photo: string;
   alt: string;
@@ -55,7 +57,8 @@ const cards: Card[] = [
     button: "bg-white text-accent",
     project: h.project,
     label: h.project,
-    title: `${h.title} ${h.accent}`,
+    title: h.title,
+    accent: h.accent,
     text: h.text,
     photo: h.photo,
     alt: `Eigenaar Mike van ${h.project} aan het werk`,
@@ -76,9 +79,9 @@ export default function Spotlight() {
   return (
     <section className="mx-auto max-w-[1500px] px-5 pt-8 md:px-10 md:pt-12">
       <SectionHeader label={k.label} title={k.title} accent={k.accent} />
-      <div className="mt-10 grid gap-14 md:mt-14 lg:grid-cols-2 lg:gap-x-6 lg:gap-y-0">
+      <div className="mt-10 grid gap-14 md:mt-14 lg:grid-cols-2 lg:gap-x-6 lg:grid-rows-[auto_auto_1fr] lg:gap-y-0">
         {cards.map((c, i) => (
-          <Reveal key={c.id} delay={i * 0.1} className="flex flex-col">
+          <Reveal key={c.id} delay={i * 0.1} className="flex flex-col lg:row-span-3 lg:grid lg:grid-rows-subgrid">
             <h3 className="font-display text-4xl leading-[0.95] md:text-5xl">{k.items[i].kop}</h3>
             <p className="mb-6 mt-2 text-lg leading-snug text-muted">{k.items[i].tekst}</p>
             <Link id={c.id} href={`/projecten/${slugify(c.project)}`} data-cursor="Bekijk" className={`group flex grow flex-col overflow-hidden rounded-3xl text-white ${c.color}`}>
@@ -87,7 +90,9 @@ export default function Spotlight() {
               </span>
               <span className="flex grow flex-col p-5 md:p-8">
                 <span className="text-xs font-semibold uppercase tracking-[0.25em] text-white/80">{c.label}</span>
-                <span className="font-display mt-2 block text-4xl leading-[0.95] md:text-5xl">{c.title}</span>
+                <span className="font-display mt-2 block text-4xl leading-[0.95] md:text-5xl">
+                  {c.title} {c.accent && <span className="block">{c.accent}</span>}
+                </span>
                 <span className="mt-3 block text-base leading-relaxed text-white/90 md:text-lg">{c.text}</span>
                 <span className="mt-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-5 pt-6">
                   <span className="flex gap-6">
