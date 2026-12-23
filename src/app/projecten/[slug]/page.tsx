@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Europa from "@/components/Europa";
 import PhotoGallery from "@/components/PhotoGallery";
 import { ProjectReview } from "@/components/Reviews";
-import Slideshow from "@/components/Slideshow";
+import Reis from "@/components/Reis";
 import VideoSwitcher from "@/components/VideoSwitcher";
 import { LogoOrName } from "@/components/Portfolio";
 import { photoSizes } from "@/lib/photoSizes";
@@ -162,9 +163,7 @@ export default async function ProjectPage(props: PageProps<"/projecten/[slug]">)
 
       <ProjectReview project={p.title} large />
 
-      {!!p.slideshow?.length && (
-        <Slideshow label={p.slideshowLabel ?? "In beeld"} slides={p.slideshow} sizes={await photoSizes(p.slideshow.map((s) => s.photo))} />
-      )}
+      {p.reis && <Reis {...p.reis} land={<Europa />} />}
 
       {!!p.verhaal?.length && (
         <section className="mt-24 md:mt-32">

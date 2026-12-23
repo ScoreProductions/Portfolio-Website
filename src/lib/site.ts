@@ -1,4 +1,5 @@
 import content from "@/content/site.json";
+import type { Halte } from "./kaart";
 
 export type Project = {
   title: string;
@@ -39,9 +40,8 @@ export type Project = {
   nietOpHome?: boolean;
   /** Story on the project page, told in chapters: heading, text and the photos that go with it. */
   verhaal?: { kop: string; tekst: string; photos?: string[] }[];
-  /** Route slideshow on the project page: photo, place and a short caption. */
-  slideshow?: { photo: string; plek: string; tekst: string }[];
-  slideshowLabel?: string;
+  /** Trip on the project page: a map with stops, and photos that each belong to a stop (`halte` = index in `haltes`). */
+  reis?: { label: string; haltes: Halte[]; slides: { photo: string; plek: string; tekst: string; halte: number }[] };
   /** Highlighted call-out on the project page, aimed at businesses like this client. */
   uitgelicht?: { kop: string; tekst: string; knop?: string };
 };
