@@ -49,6 +49,7 @@ export default function Services() {
                   // On a touch screen the first tap unfolds the panel, the second one goes to the work.
                   if (!on) {
                     e.preventDefault();
+                    e.stopPropagation(); // otherwise the smooth scroll still follows the link
                     setActive(i);
                     return;
                   }
