@@ -15,7 +15,9 @@ export default function Slideshow({ label, slides, sizes }: { label: string; sli
     const el = strip.current;
     if (!el) return;
     const max = el.scrollWidth - el.clientWidth;
-    const stops = [...el.children].map((c) => Math.min((c as HTMLElement).offsetLeft - el.offsetLeft, max));
+    const photos = [...el.children] as HTMLElement[];
+    // Measured from the first photo, so the side padding on phones does not count as a step.
+    const stops = photos.map((c) => Math.min(c.offsetLeft - photos[0].offsetLeft, max));
     const x = el.scrollLeft;
     // Past the last photo it starts over, before the first it jumps to the end.
     const to = d > 0 ? (stops.find((s) => s > x + 8) ?? 0) : ([...stops].reverse().find((s) => s < x - 8) ?? max);
