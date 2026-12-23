@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Projecten",
   description: `Alle projecten van ${site.name} (${site.brand}): televisie zoals Hunted en Het Jachtseizoen, bedrijfsfilms, campagnes, social content en eigen films.`,
   alternates: { canonical: "/projecten" },
-  openGraph: { url: "/projecten", title: `Projecten — ${site.brand}` },
+  openGraph: { url: "/projecten", title: `Projecten — ${site.brand}`, images: ["/opengraph-image"] },
 };
 
 export default function ProjectenPage() {
