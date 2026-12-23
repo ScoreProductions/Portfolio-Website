@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectenPage() {
-  const tv = site.projects.filter((p) => p.tv).length;
+  const tv = site.projects.reduce((n, p) => n + (p.tv ? (p.tvAantal ?? 1) : 0), 0);
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
