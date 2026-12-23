@@ -359,7 +359,7 @@
             "lat": 50.88,
             "lon": 4.42,
             "vlucht": true,
-            "label": "links"
+            "label": "onder"
           },
           {
             "naam": "Eindhoven",
@@ -375,7 +375,8 @@
           {
             "naam": "Keulen",
             "lat": 50.93,
-            "lon": 6.9
+            "lon": 6.9,
+            "label": "onder"
           },
           {
             "naam": "Praag",

@@ -12,7 +12,7 @@ export type Halte = {
   /** How they got here from the previous stop; flights are drawn as a dashed curve. */
   vlucht?: boolean;
   /** Side of the dot the name is on. */
-  label?: "links" | "rechts" | "boven";
+  label?: "links" | "rechts" | "boven" | "onder";
 };
 
 export const punt = (h: Pick<Halte, "lat" | "lon">) => ({ x: (h.lon - WEST) * K, y: (merc(NORTH) - merc(h.lat)) * K });

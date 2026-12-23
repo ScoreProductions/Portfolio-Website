@@ -57,11 +57,11 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
     <section ref={root} className="mt-24 md:mt-32" aria-label={label}>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
         <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">{label}</h2>
-        <div className="flex gap-1.5 md:gap-2">
+        <div className="flex gap-1 md:gap-2">
           {dagen.map((d) => {
             const on = !overzicht && dagVan(slide) === d;
             return (
-              <button key={d} onClick={() => show(slides.findIndex((s) => dagVan(s) === d))} aria-pressed={on} className={`whitespace-nowrap rounded-full border px-2.5 py-2 text-xs font-medium md:px-3.5 md:text-sm transition-colors duration-300 ${on ? "border-accent bg-accent text-white" : "border-line hover:border-fg"}`}>
+              <button key={d} onClick={() => show(slides.findIndex((s) => dagVan(s) === d))} aria-pressed={on} className={`whitespace-nowrap rounded-full border px-2 py-2 text-xs font-medium md:px-3.5 md:text-sm transition-colors duration-300 ${on ? "border-accent bg-accent text-white" : "border-line hover:border-fg"}`}>
                 {d}
               </button>
             );
@@ -104,7 +104,7 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
                 )}
                 <span
                   className={`pointer-events-none absolute whitespace-nowrap text-xs font-semibold [text-shadow:0_0_3px_#fff,0_0_3px_#fff,0_0_6px_#fff] md:text-sm ${
-                    on ? "left-0 top-12 -translate-x-1/2 md:top-16" : side === "links" ? "right-2.5 top-0 -translate-y-1/2" : side === "boven" ? "bottom-2 left-0 -translate-x-1/2" : "left-2.5 top-0 -translate-y-1/2"
+                    on ? "left-0 top-12 -translate-x-1/2 md:top-16" : side === "links" ? "right-2.5 top-0 -translate-y-1/2" : side === "boven" ? "bottom-2 left-0 -translate-x-1/2" : side === "onder" ? "left-0 top-2 -translate-x-1/2" : "left-2.5 top-0 -translate-y-1/2"
                   }`}
                 >
                   {h.naam}
