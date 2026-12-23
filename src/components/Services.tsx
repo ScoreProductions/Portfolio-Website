@@ -28,15 +28,15 @@ export default function Services() {
   const [active, setActive] = useState(0);
 
   return (
-    <section id="diensten" className="pb-16 pt-16 md:pb-28 md:pt-32">
-      <div className="mx-auto flex max-w-[1500px] flex-col gap-8 px-5 md:px-10 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
+    <section id="diensten" className="pb-10 pt-14 md:pb-28 md:pt-32">
+      <div className="mx-auto flex max-w-[1500px] flex-col gap-5 px-5 md:px-10 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
         <SectionHeader label={s.label} title={s.title} accent={s.accent} stacked />
         <Reveal className="max-w-xl lg:max-w-md">
           <p className="text-lg text-muted">{s.intro}</p>
         </Reveal>
       </div>
 
-      <Reveal className="mt-10 md:mt-14">
+      <Reveal className="mt-7 md:mt-14">
         <div className="flex flex-col gap-1 [--h:clamp(320px,34vw,620px)] lg:h-[var(--h)] lg:flex-row lg:gap-1.5">
           {items.map((it, i) => {
             const on = active === i;

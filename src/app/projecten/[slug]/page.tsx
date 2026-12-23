@@ -181,7 +181,7 @@ export default async function ProjectPage(props: PageProps<"/projecten/[slug]">)
                       ))}
                     </div>
                   </div>
-                  {!!h.photos?.length && <PhotoGallery photos={h.photos} sizes={await photoSizes(h.photos)} alt={`${p.title} — ${h.kop.toLowerCase()}`} />}
+                  {!!h.photos?.length && <PhotoGallery blocks photos={h.photos} sizes={await photoSizes(h.photos)} alt={`${p.title} — ${h.kop.toLowerCase()}`} />}
                 </div>
               ))
             )}

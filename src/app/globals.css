@@ -87,17 +87,6 @@ body {
   }
 }
 
-/* Google reviews drifting by on the homepage. */
-.reviews-track {
-  animation: reviews-drift 60s linear infinite;
-}
-.reviews-track:hover,
-.reviews-track:focus-within {
-  animation-play-state: paused;
-}
-@keyframes reviews-drift {
-  to { transform: translateX(-50%); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .reviews-track { animation: none; }
-}
+/* Strips you swipe sideways, without a scrollbar in view. */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

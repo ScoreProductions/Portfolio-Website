@@ -1016,6 +1016,10 @@
     "title": "Gewerkt met / voor",
     "items": [
       {
+        "name": "Het Vloerenhof",
+        "logo": "/logos/het-vloerenhof.svg"
+      },
+      {
         "name": "Channely",
         "logo": "/logos/channely.svg"
       },
@@ -1038,6 +1042,10 @@
       {
         "name": "Signal.Stream",
         "logo": "/logos/signal-stream.svg"
+      },
+      {
+        "name": "StukTV",
+        "logo": "/logos/stuktv.webp"
       },
       {
         "name": "Hix",
@@ -1122,6 +1130,14 @@
       {
         "name": "Renee Rose",
         "logo": "/logos/renee-rose.webp"
+      },
+      {
+        "name": "Victoria '28",
+        "logo": ""
+      },
+      {
+        "name": "Pure Studio",
+        "logo": ""
       }
     ]
   },

@@ -79,7 +79,7 @@ export default function Spotlight() {
   return (
     <section className="mx-auto max-w-[1500px] px-5 pt-8 md:px-10 md:pt-12">
       <SectionHeader label={k.label} title={k.title} accent={k.accent} />
-      <div className="mt-10 grid gap-14 md:mt-14 lg:grid-cols-2 lg:gap-x-6 lg:grid-rows-[auto_auto_1fr] lg:gap-y-0">
+      <div className="mt-7 grid gap-12 md:mt-14 lg:grid-cols-2 lg:gap-x-6 lg:grid-rows-[auto_auto_1fr] lg:gap-y-0">
         {cards.map((c, i) => (
           <Reveal key={c.id} delay={i * 0.1} className="flex flex-col lg:row-span-3 lg:grid lg:grid-rows-subgrid">
             <h3 className="font-display text-4xl leading-[0.95] md:text-5xl">{k.items[i].kop}</h3>

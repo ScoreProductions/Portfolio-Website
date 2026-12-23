@@ -6,9 +6,9 @@ import SectionHeader from "./SectionHeader";
 export default function Process() {
   const w = site.werkwijze;
   return (
-    <section id="werkwijze" className="mx-auto max-w-[1500px] px-5 pt-16 md:px-10 md:pt-36">
+    <section id="werkwijze" className="mx-auto max-w-[1500px] px-5 pt-12 md:px-10 md:pt-36">
       <SectionHeader label={w.label} title={w.title} accent={w.accent} />
-      <ol className="mt-10 grid gap-8 sm:grid-cols-2 md:mt-14 md:gap-10 lg:grid-cols-4">
+      <ol className="mt-7 grid gap-7 sm:grid-cols-2 md:mt-14 md:gap-10 lg:grid-cols-4">
         {w.stappen.map((st, i) => (
           <li key={st.kop}>
             <Reveal delay={i * 0.06} className="h-full border-t-2 border-accent pt-5">

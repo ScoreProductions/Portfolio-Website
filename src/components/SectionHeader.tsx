@@ -5,6 +5,10 @@ import type { ReactNode } from "react";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
+// The h2 is what gets watched, not the text inside: that starts pushed out of view, and iPhones then may never see it come in.
+const reveal = { initial: "hidden", whileInView: "show", viewport: { once: true } } as const;
+const rise = (delay = 0) => ({ hidden: { y: "100%" }, show: { y: "0%", transition: { duration: 1, delay, ease } } });
+
 export default function SectionHeader({
   label,
   title,
@@ -36,11 +40,11 @@ export default function SectionHeader({
           {label}
         </motion.p>
         {title && (
-          <h2 className="font-display mt-4 overflow-hidden text-7xl leading-[0.9] md:text-[9rem]">
-            <motion.span className="block" initial={{ y: "100%" }} whileInView={{ y: "0%" }} viewport={{ once: true }} transition={{ duration: 1, ease }}>
+          <motion.h2 {...reveal} className="font-display mt-4 overflow-hidden text-7xl leading-[0.9] md:text-[9rem]">
+            <motion.span className="block" variants={rise()}>
               {title} {accent && <span className="text-accent">{accent}</span>}
             </motion.span>
-          </h2>
+          </motion.h2>
         )}
         {children}
       </div>
@@ -65,11 +69,11 @@ export default function SectionHeader({
       >
         {label}
       </motion.p>
-      <h2 className="font-display mt-2 overflow-hidden text-6xl leading-[0.92] md:text-8xl">
-        <motion.span className="block" initial={{ y: "100%" }} whileInView={{ y: "0%" }} viewport={{ once: true }} transition={{ duration: 1, delay: 0.1, ease }}>
+      <motion.h2 {...reveal} className="font-display mt-2 overflow-hidden text-6xl leading-[0.92] md:text-8xl">
+        <motion.span className="block" variants={rise(0.1)}>
           {title} {accent && <span className={`text-accent ${stacked ? "block" : ""}`}>{accent}</span>}
         </motion.span>
-      </h2>
+      </motion.h2>
       {children}
     </div>
   );

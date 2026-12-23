@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { reviewOf, site, slugify, type Review } from "@/lib/site";
+import { reviewOf, site, type Review } from "@/lib/site";
+import ReviewStrip from "./ReviewStrip";
 import SectionHeader from "./SectionHeader";
 
 const r = site.reviews;
@@ -16,7 +16,7 @@ export function Stars({ className = "h-4 w-4" }: { className?: string }) {
   );
 }
 
-function Name({ review }: { review: Review }) {
+export function ReviewName({ review }: { review: Review }) {
   return (
     <>
       <span className="font-semibold">{review.naam}</span>
@@ -25,30 +25,10 @@ function Name({ review }: { review: Review }) {
   );
 }
 
-function Card({ review, copy }: { review: Review; copy?: boolean }) {
-  const cls = "flex h-full w-[min(82vw,400px)] flex-col rounded-3xl border border-line bg-white p-6 shadow-[0_12px_40px_rgba(0,0,0,0.06)] transition-[border-color,transform] duration-500 hover:-translate-y-1 hover:border-accent md:p-7";
-  const body = (
-    <>
-      <Stars />
-      <span className="mt-4 line-clamp-6 leading-relaxed">{review.tekst.replace(/\n+/g, " ")}</span>
-      <span className="mt-auto pt-5 text-sm">
-        <Name review={review} />
-        <span className="mt-1 block font-semibold text-accent">{review.project ? "Bekijk het project →" : "Lees op Google ↗"}</span>
-      </span>
-    </>
-  );
-  const tab = copy ? -1 : undefined;
-  return review.project ? (
-    <Link href={`/projecten/${slugify(review.project)}`} tabIndex={tab} className={cls}>{body}</Link>
-  ) : (
-    <a href={r.link} target="_blank" rel="noopener noreferrer" tabIndex={tab} className={cls}>{body}</a>
-  );
-}
-
-/** Google score plus the reviews drifting by; stands still on hover or focus, and can be swiped when motion is off. */
+/** Google score plus the reviews in a strip you can swipe through. */
 export default function Reviews() {
   return (
-    <section id="reviews" className="overflow-hidden pt-20 md:pt-32">
+    <section id="reviews" className="overflow-hidden pt-16 md:pt-32">
       <div className="mx-auto flex max-w-[1500px] flex-col gap-6 px-5 md:flex-row md:items-end md:justify-between md:px-10">
         <SectionHeader label="Reviews" title="Wat klanten" accent="zeggen" />
         <a href={r.link} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4">
@@ -59,19 +39,7 @@ export default function Reviews() {
           </span>
         </a>
       </div>
-      <div className="mt-10 pb-10 motion-reduce:overflow-x-auto md:mt-14">
-        <div className="reviews-track flex w-max">
-          {[false, true].map((copy) => (
-            <ul key={String(copy)} aria-hidden={copy || undefined} className={`flex shrink-0 gap-4 pr-4 md:gap-6 md:pr-6 ${copy ? "motion-reduce:hidden" : ""}`}>
-              {r.items.map((x) => (
-                <li key={x.naam}>
-                  <Card review={x} copy={copy} />
-                </li>
-              ))}
-            </ul>
-          ))}
-        </div>
-      </div>
+      <ReviewStrip />
     </section>
   );
 }

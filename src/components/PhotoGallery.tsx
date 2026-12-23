@@ -2,10 +2,29 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { clipOf } from "@/lib/site";
 import LoopVideo from "./LoopVideo";
+
+type Block = { big: number; stack: number[] } | { row: number[] };
+
+/** Divides photos into full-width blocks with straight edges and hardly any cropping: three upright photos become one large with two stacked beside it, wide photos get their own row. */
+function toBlocks(ratios: number[]): Block[] {
+  const all = ratios.map((_, i) => i);
+  const wide = all.filter((i) => ratios[i] >= 1);
+  const tall = all.filter((i) => ratios[i] < 1);
+  const out: { at: number; block: Block }[] = [];
+  while (tall.length >= 3) {
+    const three = tall.splice(0, 3);
+    const big = three.reduce((a, b) => (ratios[b] < ratios[a] ? b : a));
+    out.push({ at: three[0], block: { big, stack: three.filter((i) => i !== big) } });
+  }
+  if (tall.length === 1 && wide.length) tall.push(wide.shift()!);
+  if (tall.length) out.push({ at: Math.min(...tall), block: { row: tall.sort((a, b) => a - b) } });
+  for (const i of wide) out.push({ at: i, block: { row: [i] } });
+  return out.sort((a, b) => a.at - b.at).map((x) => x.block);
+}
 
 /** Thumbnail grid that opens photos in an in-page lightbox (arrows, swipe, Esc). */
 export default function PhotoGallery({
@@ -13,6 +32,7 @@ export default function PhotoGallery({
   alt,
   sizes,
   wide = false,
+  blocks = false,
   renderGrid,
 }: {
   photos: string[];
@@ -20,6 +40,8 @@ export default function PhotoGallery({
   sizes?: { w: number; h: number }[];
   alt: string;
   wide?: boolean;
+  /** Straight blocks (see `toBlocks`) instead of masonry columns; needs `sizes`. */
+  blocks?: boolean;
   /** Custom thumbnail layout; receives a callback that opens the lightbox at a photo index. */
   renderGrid?: (open: (i: number) => void) => ReactNode;
 }) {
@@ -41,9 +63,32 @@ export default function PhotoGallery({
     return () => window.removeEventListener("keydown", key, true);
   });
 
+  const ratios = blocks ? sizes?.map((s) => s.w / s.h) : undefined;
+  const tile = (i: number, className: string, style: CSSProperties) => (
+    <button key={photos[i]} onClick={() => setOpen(i)} aria-label={`Foto ${i + 1} groot bekijken`} className={`group relative block min-w-0 overflow-hidden rounded-xl bg-line ${className}`} style={style} data-cursor="Bekijk">
+      <Image src={photos[i]} alt={alt} fill sizes="(min-width: 768px) 45vw, 90vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+      {clipOf(photos[i]) && <LoopVideo src={clipOf(photos[i])!} />}
+    </button>
+  );
+
   return (
     <>
-      {renderGrid ? renderGrid(setOpen) : (
+      {renderGrid ? renderGrid(setOpen) : ratios ? (
+      <div className="space-y-3 md:space-y-4">
+        {toBlocks(ratios).map((b, k) =>
+          "row" in b ? (
+            <div key={k} className="flex gap-3 md:gap-4">
+              {b.row.map((i) => tile(i, "basis-0", { flexGrow: ratios[i], aspectRatio: ratios[i] }))}
+            </div>
+          ) : (
+            <div key={k} className="flex gap-3 md:gap-4">
+              {tile(b.big, "basis-0", { flexGrow: ratios[b.big] * b.stack.reduce((n, i) => n + 1 / ratios[i], 0), aspectRatio: ratios[b.big] })}
+              <div className="flex min-w-0 grow basis-0 flex-col gap-3 md:gap-4">{b.stack.map((i) => tile(i, "min-h-0 w-full basis-0", { flexGrow: 1 / ratios[i] }))}</div>
+            </div>
+          )
+        )}
+      </div>
+      ) : (
       // Masonry columns: each photo keeps its own aspect ratio (portrait stays portrait, landscape stays landscape).
       <div className={`mt-4 gap-3 ${wide ? "columns-2 md:columns-3 md:gap-4" : "columns-2"}`}>
         {photos.map((src, i) => (
