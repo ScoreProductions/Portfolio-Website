@@ -12,13 +12,13 @@ export default function Latest() {
   const [main, ...rest] = n.photos;
 
   return (
-    <section id="nieuwste" className="bg-fg text-white">
-      <div className="mx-auto grid max-w-[1500px] items-center gap-12 px-5 py-16 md:grid-cols-[1fr_1.25fr] md:gap-16 md:px-10 md:py-32">
+    <div id="nieuwste" className="overflow-hidden rounded-3xl bg-fg text-white md:rounded-[2.5rem]">
+      <div className="grid items-center gap-12 px-5 py-10 md:grid-cols-[1fr_1.25fr] md:gap-14 md:p-14">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-white/70">
             {n.label} · {project.brand.split(" · ")[0]}
           </p>
-          <h2 className="font-display mt-4 text-6xl leading-[0.92] md:text-7xl xl:text-8xl">{project.title}</h2>
+          <h4 className="font-display mt-4 text-6xl leading-[0.92] md:text-7xl xl:text-8xl">{project.title}</h4>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85 md:text-xl">{n.text}</p>
           <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-5">
             {n.facts.map((f) => (
@@ -47,6 +47,6 @@ export default function Latest() {
           </Link>
         </Reveal>
       </div>
-    </section>
+    </div>
   );
 }

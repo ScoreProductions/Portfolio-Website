@@ -1124,7 +1124,14 @@
         "label": "foto's"
       }
     ],
-    "knop": "Plan een kennismaking"
+    "knop": "Plan een kennismaking",
+    "volgorde": [
+      "Interviews",
+      "Social ad",
+      "Algemene video · headervideo",
+      "Werkzaamheden",
+      "Voor en na"
+    ]
   },
   "werkwijze": {
     "label": "Werkwijze",
@@ -1171,6 +1178,21 @@
       {
         "getal": "4750",
         "label": "kilometer"
+      }
+    ]
+  },
+  "kanten": {
+    "label": "Uitgelicht",
+    "title": "Twee kanten",
+    "accent": "van mijn werk",
+    "items": [
+      {
+        "kop": "Voor televisie",
+        "tekst": "Hier ben ik meestal producer. Ik regel alles achter de schermen, zodat de rest zijn werk kan doen."
+      },
+      {
+        "kop": "Voor bedrijven",
+        "tekst": "Hier maak ik het hele verhaal zelf: idee, planning, camera, montage en foto's."
       }
     ]
   }

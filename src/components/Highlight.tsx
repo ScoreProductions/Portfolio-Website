@@ -4,6 +4,9 @@ import { site, slugify, youtubeThumb } from "@/lib/site";
 import { Corners } from "./Frame";
 import { Reveal } from "./Reveal";
 
+/** Position in the wanted order; titles that are not listed go last. */
+const rank = (order: string[], title: string) => (order.includes(title) ? order.indexOf(title) : order.length);
+
 /** Homepage spotlight on one project (set in site.json → highlight): what the client asked for and everything they got. */
 export default function Highlight() {
   const h = site.highlight;
@@ -11,8 +14,11 @@ export default function Highlight() {
   if (!h || !project) return null;
   const href = `/projecten/${slugify(project.title)}`;
 
+  // Order of the video tiles in this block; the project page keeps its own order.
+  const items = [...(project.items ?? [])].sort((a, b) => rank(h.volgorde, a.title) - rank(h.volgorde, b.title));
+
   return (
-    <section id="uitgelicht" className="bg-accent text-white">
+    <div id="uitgelicht" className="overflow-hidden rounded-3xl bg-accent text-white md:rounded-[2.5rem]">
       <div className="grid md:grid-cols-2">
         <div className="relative aspect-[4/5] overflow-hidden md:aspect-auto md:min-h-[640px]">
           <Image src={h.photo} alt={`Eigenaar Mike van ${project.title} aan het werk`} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_15%]" />
@@ -22,10 +28,10 @@ export default function Highlight() {
           <p className="text-xs font-semibold uppercase tracking-[0.35em] text-white/90">
             {h.label} · {project.title}
           </p>
-          <h2 className="font-display mt-4 text-6xl leading-[0.92] md:text-7xl xl:text-8xl">
+          <h4 className="font-display mt-4 text-6xl leading-[0.92] md:text-7xl xl:text-8xl">
             <span className="block">{h.title}</span>
             <span className="block">{h.accent}</span>
-          </h2>
+          </h4>
           <p className="mt-6 max-w-xl text-lg leading-relaxed md:text-xl">{h.text}</p>
           <dl className="mt-8 flex flex-wrap gap-x-12 gap-y-5">
             {h.facts.map((f) => (
@@ -46,9 +52,9 @@ export default function Highlight() {
         </Reveal>
       </div>
 
-      {!!project.items?.length && (
+      {!!items.length && (
         <ul className="grid grid-cols-2 gap-1 pt-1 md:grid-cols-5 md:gap-1.5 md:pt-1.5">
-          {project.items.map((it, i) => {
+          {items.map((it, i) => {
             const thumb = it.thumbnail || (it.video && youtubeThumb(it.video));
             return (
               <li key={it.title} className={i === 0 ? "col-span-2 md:col-span-1" : ""}>
@@ -62,6 +68,6 @@ export default function Highlight() {
           })}
         </ul>
       )}
-    </section>
+    </div>
   );
 }
