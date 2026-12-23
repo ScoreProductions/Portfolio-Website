@@ -3,6 +3,9 @@
 import Image from "next/image";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { punt, type Halte } from "@/lib/kaart";
+import { clipOf } from "@/lib/site";
+import LoopVideo from "./LoopVideo";
+import Vlag, { landNaam } from "./Vlag";
 
 type Slide = { photo: string; plek: string; tekst: string; halte: number };
 
@@ -18,14 +21,20 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
   const [overzicht, setOverzicht] = useState(true);
   const [playing, setPlaying] = useState(true);
   const [visible, setVisible] = useState(false);
+  // Clips play by themselves; a tap pauses or resumes.
+  const [clipAan, setClipAan] = useState(true);
+  const [clipLoopt, setClipLoopt] = useState(false);
   const slide = slides[i];
+  const clip = clipOf(slide.photo);
   const punten = haltes.map(punt);
   const cam = overzicht ? { x: 500, y: 500, s: 1 } : { ...punten[slide.halte], s: ZOOM };
+  const landen = [...new Set(haltes.map((h) => h.land))];
   const dagen = [...new Set(slides.map(dagVan))];
 
   const show = (n: number) => {
     setPlaying(false);
     setOverzicht(false);
+    setClipAan(true);
     setI((n + slides.length) % slides.length);
   };
 
@@ -44,9 +53,9 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
         setOverzicht(true);
         setI(0);
       } else setI(i + 1);
-    }, overzicht ? 3000 : 4500);
+    }, overzicht ? 3000 : clip ? 7500 : 4500);
     return () => clearTimeout(t);
-  }, [playing, visible, overzicht, i, slides.length]);
+  }, [playing, visible, overzicht, i, clip, slides.length]);
 
   // A city that is visited twice gets one dot.
   const eerste = haltes.map((h, k) => haltes.findIndex((x) => x.naam === h.naam) === k);
@@ -56,7 +65,16 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
   return (
     <section ref={root} className="mt-24 md:mt-32" aria-label={label}>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
-        <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">{label}</h2>
+        <div className="flex items-center gap-4">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.3em] text-accent">{label}</h2>
+          <span className="flex gap-1.5">
+            {landen.map((l) => (
+              <span key={l} title={landNaam[l]} className="flex">
+                <Vlag land={l} className="h-3.5 w-[21px]" />
+              </span>
+            ))}
+          </span>
+        </div>
         <div className="flex gap-1 md:gap-2">
           {dagen.map((d) => {
             const on = !overzicht && dagVan(slide) === d;
@@ -107,6 +125,7 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
                     on ? "left-0 top-12 -translate-x-1/2 md:top-16" : side === "links" ? "right-2.5 top-0 -translate-y-1/2" : side === "boven" ? "bottom-2 left-0 -translate-x-1/2" : side === "onder" ? "left-0 top-2 -translate-x-1/2" : "left-2.5 top-0 -translate-y-1/2"
                   }`}
                 >
+                  <Vlag land={h.land} className="mr-1.5 h-2.5 w-[15px] md:h-3 md:w-[18px]" />
                   {h.naam}
                 </span>
               </div>
@@ -132,15 +151,36 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
               start.current = null;
             }}
           >
+            {/* Order of layers: photos, then the clip, then its play button. */}
             {slides.map((s, k) => {
               // Only the photo itself and its neighbours are loaded.
               const near = Math.min(Math.abs(k - i), slides.length - Math.abs(k - i)) <= 1;
               return near ? <Image key={s.photo} src={s.photo} alt={k === i ? `${s.plek}: ${s.tekst}` : ""} aria-hidden={k !== i} fill draggable={false} sizes="(min-width: 768px) 500px, 100vw" className={`object-cover transition-opacity duration-700 ${k === i ? "opacity-100" : "opacity-0"}`} /> : null;
             })}
+            {clip && (
+              <>
+                <LoopVideo key={clip} src={clip} active={clipAan && visible} onState={setClipLoopt} className={`transition-opacity duration-500 ${clipLoopt || !clipAan ? "opacity-100" : "opacity-0"}`} />
+                <button
+                  onClick={() => {
+                    setPlaying(false);
+                    setClipAan(!clipLoopt);
+                  }}
+                  aria-label={clipLoopt ? "Pauzeer de video" : "Speel de video af"}
+                  className="absolute bottom-3 right-3 flex h-11 w-11 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur-md transition-colors duration-300 hover:bg-accent md:bottom-4 md:right-4"
+                >
+                  <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor">
+                    <path d={clipLoopt ? "M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" : "M8 5v14l11-7z"} />
+                  </svg>
+                </button>
+              </>
+            )}
           </div>
           <div className="mt-4 flex items-start justify-between gap-4">
             <p className="min-h-[4.5rem]" aria-live={playing ? "off" : "polite"}>
-              <span className="block text-xs font-semibold uppercase tracking-[0.15em] text-accent">{slide.plek}</span>
+              <span className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.15em] text-accent">
+                <Vlag land={haltes[slide.halte].land} />
+                {slide.plek}
+              </span>
               <span className="mt-1 block text-lg leading-snug">{slide.tekst}</span>
             </p>
             <div className="flex shrink-0 gap-2">

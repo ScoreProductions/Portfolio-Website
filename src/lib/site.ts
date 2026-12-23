@@ -149,3 +149,6 @@ export function youtubeThumb(url: string) {
   if (yt && /youtube\.com\/shorts\//.test(url)) return `https://i.ytimg.com/vi/${yt[1]}/${shortsThumb[yt[1]] ?? "oardefault"}.jpg`;
   return yt ? `https://i.ytimg.com/vi/${yt[1]}/maxresdefault.jpg` : null;
 }
+
+/** Short silent clip that belongs to a photo (site.json → clips); the photo is the still that shows while it loads. */
+export const clipOf = (photo: string) => (site.clips as Record<string, string>)[photo] as string | undefined;

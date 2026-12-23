@@ -330,59 +330,68 @@
             "naam": "Utrecht",
             "lat": 52.09,
             "lon": 5.12,
-            "label": "boven"
+            "label": "boven",
+            "land": "NL"
           },
           {
             "naam": "Düsseldorf",
             "lat": 51.25,
-            "lon": 6.78
+            "lon": 6.78,
+            "land": "DE"
           },
           {
             "naam": "Frankfurt",
             "lat": 50.05,
             "lon": 8.57,
-            "vlucht": true
+            "vlucht": true,
+            "land": "DE"
           },
           {
             "naam": "Venetië",
             "lat": 45.44,
             "lon": 12.33,
-            "vlucht": true
+            "vlucht": true,
+            "land": "IT"
           },
           {
             "naam": "Florence",
             "lat": 43.77,
-            "lon": 11.25
+            "lon": 11.25,
+            "land": "IT"
           },
           {
             "naam": "Brussel",
             "lat": 50.88,
             "lon": 4.42,
             "vlucht": true,
-            "label": "onder"
+            "label": "onder",
+            "land": "BE"
           },
           {
             "naam": "Eindhoven",
             "lat": 51.44,
             "lon": 5.48,
-            "label": "links"
+            "label": "links",
+            "land": "NL"
           },
           {
             "naam": "Düsseldorf",
             "lat": 51.25,
-            "lon": 6.78
+            "lon": 6.78,
+            "land": "DE"
           },
           {
-            "naam": "Keulen",
-            "lat": 50.93,
-            "lon": 6.9,
-            "label": "onder"
+            "naam": "Frankfurt",
+            "lat": 50.05,
+            "lon": 8.57,
+            "land": "DE"
           },
           {
             "naam": "Praag",
             "lat": 50.09,
             "lon": 14.42,
-            "vlucht": true
+            "vlucht": true,
+            "land": "CZ"
           }
         ],
         "slides": [
@@ -467,13 +476,13 @@
           {
             "photo": "/images/stuk/busje.jpg",
             "plek": "Dag 5 · Duitsland",
-            "tekst": "Met z'n allen in het busje",
+            "tekst": "Met z'n allen in het busje, op weg naar Frankfurt",
             "halte": 8
           },
           {
             "photo": "/images/stuk/praag-vliegveld.jpg",
             "plek": "Dag 5 · Praag",
-            "tekst": "Geland in Praag",
+            "tekst": "Geland in Praag, en dat mag gevierd worden",
             "halte": 9
           },
           {
@@ -1338,5 +1347,15 @@
         "project": "Channely"
       }
     ]
+  },
+  "clips": {
+    "/images/stuk/dusseldorf-bus.jpg": "/videos/stuk/dusseldorf-bus.mp4",
+    "/images/stuk/eindhoven-draaien.jpg": "/videos/stuk/eindhoven-draaien.mp4",
+    "/images/stuk/eindhoven-koffer.jpg": "/videos/stuk/eindhoven-koffer.mp4",
+    "/images/stuk/florence-koffer.jpg": "/videos/stuk/florence-koffer.mp4",
+    "/images/stuk/florence-raam.jpg": "/videos/stuk/florence-raam.mp4",
+    "/images/stuk/praag-vliegveld.jpg": "/videos/stuk/praag-vliegveld.mp4",
+    "/images/stuk/start-utrecht.jpg": "/videos/stuk/start-utrecht.mp4",
+    "/images/stuk/venetie-filmen.jpg": "/videos/stuk/venetie-filmen.mp4"
   }
 }

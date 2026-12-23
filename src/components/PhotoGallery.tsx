@@ -4,6 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useEffect, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { clipOf } from "@/lib/site";
+import LoopVideo from "./LoopVideo";
 
 /** Thumbnail grid that opens photos in an in-page lightbox (arrows, swipe, Esc). */
 export default function PhotoGallery({
@@ -54,6 +56,7 @@ export default function PhotoGallery({
             data-cursor="Bekijk"
           >
             <Image src={src} alt={alt} fill sizes={wide ? "(min-width: 768px) 33vw, 50vw" : "(min-width: 768px) 25vw, 50vw"} className="object-cover transition-transform duration-700 group-hover:scale-105" />
+            {clipOf(src) && <LoopVideo src={clipOf(src)!} />}
           </button>
         ))}
       </div>
@@ -91,7 +94,11 @@ export default function PhotoGallery({
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <Image src={photos[open]} alt={alt} fill sizes="100vw" className="object-contain" />
+                  {clipOf(photos[open]) ? (
+                    <video src={clipOf(photos[open])} poster={photos[open]} controls autoPlay muted loop playsInline className="absolute inset-0 h-full w-full object-contain" />
+                  ) : (
+                    <Image src={photos[open]} alt={alt} fill sizes="100vw" className="object-contain" />
+                  )}
                 </motion.div>
                 {photos.length > 1 &&
                   [-1, 1].map((d) => (
