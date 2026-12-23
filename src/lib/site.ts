@@ -13,6 +13,8 @@ export type Project = {
   preview: string;
   thumbnail: string;
   tv?: boolean;
+  /** How many tv productions this project counts for in the counter on /projecten (default 1), e.g. 2 for Hunted + Hunted VIPS. */
+  tvAantal?: number;
   /** Small line under the title on the tile (items override it). */
   subtitle?: string;
   jaar?: string;
