@@ -125,7 +125,8 @@ export default function Reis({ label, slides, haltes, land }: { label: string; s
                     on ? "left-0 top-12 -translate-x-1/2 md:top-16" : side === "links" ? "right-2.5 top-0 -translate-y-1/2" : side === "boven" ? "bottom-2 left-0 -translate-x-1/2" : side === "onder" ? "left-0 top-2 -translate-x-1/2" : "left-2.5 top-0 -translate-y-1/2"
                   }`}
                 >
-                  <Vlag land={h.land} className="mr-1.5 h-2.5 w-[15px] md:h-3 md:w-[18px]" />
+                  {/* Eindhoven sits at the edge of the small map: no room for a flag there. */}
+                  <Vlag land={h.land} className={`mr-1.5 h-2.5 w-[15px] md:h-3 md:w-[18px] ${overzicht && h.naam === "Eindhoven" ? "max-md:hidden" : ""}`} />
                   {h.naam}
                 </span>
               </div>
