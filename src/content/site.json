@@ -267,252 +267,6 @@
       "nietOpHome": true
     },
     {
-      "title": "Waar de F*ck is Stuk?",
-      "brand": "Videoland · StukTV",
-      "roles": [
-        "Producer"
-      ],
-      "soort": [
-        "TV"
-      ],
-      "functie": "Producer (team Michella Kox & Sjorleone)",
-      "description": "Giel, Thomas en Stefan van StukTV verstoppen zich ergens in Europa. Acht bekende duo's gaan achter ze aan, met hulp van iedereen die thuis meekijkt en tips doorgeeft. Eigenlijk Het Jachtseizoen, maar dan andersom.\n\nIk ging als producer mee met Michella Kox en Sjorleone. Zes dagen, vijf landen en 4750 kilometer, tot en met de finale in Praag. Een supergaaf avontuur.",
-      "video": "https://youtu.be/SFuAm_bWpSk",
-      "preview": "",
-      "thumbnail": "",
-      "tv": true,
-      "jaar": "2026",
-      "via": "Signal.Stream",
-      "timeline": [
-        {
-          "label": "Seizoen 2",
-          "date": "Producer · 2026"
-        }
-      ],
-      "kijk": {
-        "label": "Videoland",
-        "url": "https://www.videoland.com"
-      },
-      "verhaal": [
-        {
-          "kop": "Alles behalve de camera",
-          "tekst": "De cameraman filmt, de verslaggever volgt het verhaal en Michella en Sjorleone spelen het spel. Alles waar zij op dat moment geen tijd voor hebben, regelde ik.\n\nVervoer, hotels, eten en drinken. De techniek die mee moest, de financiën onderweg, en 's avonds het beeld inladen en veilig wegzetten.",
-          "photos": [
-            "/images/stuk/venetie-filmen.jpg",
-            "/images/stuk/florence-koffer.jpg",
-            "/images/stuk/koffer.jpg"
-          ]
-        },
-        {
-          "kop": "Over een uur vliegen",
-          "tekst": "Dit programma laat zich niet plannen. Komt er een goede tip binnen, dan wil je duo het liefst over een uur in de lucht zitten. Dan moet je snel schakelen: tickets, een taxi, een bed voor iedereen.\n\nZo word je 's ochtends wakker in Florence, land je in Brussel en lig je 's avonds in Nederland in bed. Tel Duitsland en Tsjechië erbij op en je hebt vijf landen in zes dagen.",
-          "photos": [
-            "/images/stuk/raampje.jpg",
-            "/images/stuk/frankfurt.jpg",
-            "/images/stuk/zonsopkomst.jpg"
-          ]
-        },
-        {
-          "kop": "En een beetje sfeer",
-          "tekst": "Zes dagen lang zit je met een klein team in een bubbel. Lange dagen, weinig slaap en steeds een andere stad.\n\nEen mooi avontuur, waar je af en toe even bij stil mag staan. En waar een beetje goede sfeer nooit kwaad kan.",
-          "photos": [
-            "/images/stuk/team.jpg",
-            "/images/stuk/ijsje.jpg",
-            "/images/stuk/wijn.jpg",
-            "/images/stuk/praag-hotel.jpg"
-          ]
-        }
-      ],
-      "reis": {
-        "label": "De reis in beeld",
-        "haltes": [
-          {
-            "naam": "Utrecht",
-            "lat": 52.09,
-            "lon": 5.12,
-            "label": "boven",
-            "land": "NL"
-          },
-          {
-            "naam": "Düsseldorf",
-            "lat": 51.25,
-            "lon": 6.78,
-            "land": "DE"
-          },
-          {
-            "naam": "Frankfurt",
-            "lat": 50.05,
-            "lon": 8.57,
-            "vlucht": true,
-            "land": "DE"
-          },
-          {
-            "naam": "Venetië",
-            "lat": 45.44,
-            "lon": 12.33,
-            "vlucht": true,
-            "land": "IT"
-          },
-          {
-            "naam": "Florence",
-            "lat": 43.77,
-            "lon": 11.25,
-            "land": "IT"
-          },
-          {
-            "naam": "Brussel",
-            "lat": 50.88,
-            "lon": 4.42,
-            "vlucht": true,
-            "label": "onder",
-            "land": "BE"
-          },
-          {
-            "naam": "Eindhoven",
-            "lat": 51.44,
-            "lon": 5.48,
-            "label": "links",
-            "land": "NL"
-          },
-          {
-            "naam": "Düsseldorf",
-            "lat": 51.25,
-            "lon": 6.78,
-            "land": "DE"
-          },
-          {
-            "naam": "Frankfurt",
-            "lat": 50.05,
-            "lon": 8.57,
-            "land": "DE"
-          },
-          {
-            "naam": "Praag",
-            "lat": 50.09,
-            "lon": 14.42,
-            "vlucht": true,
-            "land": "CZ"
-          }
-        ],
-        "slides": [
-          {
-            "photo": "/images/stuk/start-utrecht.jpg",
-            "plek": "Dag 1 · Utrecht",
-            "tekst": "De start, bij het Spoorwegmuseum",
-            "halte": 0
-          },
-          {
-            "photo": "/images/stuk/oldtimer.jpg",
-            "plek": "Dag 1 · Nederland",
-            "tekst": "Vertrek in stijl",
-            "halte": 0
-          },
-          {
-            "photo": "/images/stuk/vliegveld.jpg",
-            "plek": "Dag 1 · Düsseldorf",
-            "tekst": "Op naar de eerste vlucht",
-            "halte": 1
-          },
-          {
-            "photo": "/images/stuk/overstap.jpg",
-            "plek": "Dag 1 · Frankfurt",
-            "tekst": "Overstappen naar Venetië",
-            "halte": 2
-          },
-          {
-            "photo": "/images/stuk/san-marco.jpg",
-            "plek": "Dag 2 · Venetië",
-            "tekst": "Vroeg op, dan heb je het plein voor jezelf",
-            "halte": 3
-          },
-          {
-            "photo": "/images/stuk/gondels.jpg",
-            "plek": "Dag 2 · Venetië",
-            "tekst": "Even zitten aan het water",
-            "halte": 3
-          },
-          {
-            "photo": "/images/stuk/watertaxi.jpg",
-            "plek": "Dag 2 · Venetië",
-            "tekst": "Taxi geregeld. Wel een boot",
-            "halte": 3
-          },
-          {
-            "photo": "/images/stuk/florence.jpg",
-            "plek": "Dag 2 · Florence",
-            "tekst": "Zelfde dag, volgende stad",
-            "halte": 4
-          },
-          {
-            "photo": "/images/stuk/florence-raam.jpg",
-            "plek": "Dag 3 · Florence",
-            "tekst": "Wakker worden met dit uitzicht",
-            "halte": 4
-          },
-          {
-            "photo": "/images/stuk/eindhoven-koffer.jpg",
-            "plek": "Dag 3 · Eindhoven",
-            "tekst": "Via Brussel terug in Nederland. De spelkoffer reist mee",
-            "halte": 6
-          },
-          {
-            "photo": "/images/stuk/eindhoven-draaien.jpg",
-            "plek": "Dag 3 · Eindhoven",
-            "tekst": "Sjorleone aan het werk, camera erbovenop",
-            "halte": 6
-          },
-          {
-            "photo": "/images/stuk/eindhoven.jpg",
-            "plek": "Dag 4 · Eindhoven",
-            "tekst": "Draaien in het Philips Stadion",
-            "halte": 6
-          },
-          {
-            "photo": "/images/stuk/dusseldorf-bus.jpg",
-            "plek": "Dag 5 · Düsseldorf",
-            "tekst": "Vroeg op en direct draaien",
-            "halte": 7
-          },
-          {
-            "photo": "/images/stuk/busje.jpg",
-            "plek": "Dag 5 · Duitsland",
-            "tekst": "Met z'n allen in het busje, op weg naar Frankfurt",
-            "halte": 8
-          },
-          {
-            "photo": "/images/stuk/praag-vliegveld.jpg",
-            "plek": "Dag 5 · Praag",
-            "tekst": "Geland in Praag, en dat mag gevierd worden",
-            "halte": 9
-          },
-          {
-            "photo": "/images/stuk/praag-auto.jpg",
-            "plek": "Dag 5 · Praag",
-            "tekst": "En meteen weer door",
-            "halte": 9
-          },
-          {
-            "photo": "/images/stuk/praag-cameraman.jpg",
-            "plek": "Dag 6 · Praag",
-            "tekst": "Met Jarl, onze cameraman",
-            "halte": 9
-          },
-          {
-            "photo": "/images/stuk/karelsbrug.jpg",
-            "plek": "Dag 6 · Praag",
-            "tekst": "Draaien op de Karelsbrug",
-            "halte": 9
-          },
-          {
-            "photo": "/images/stuk/fietsen.jpg",
-            "plek": "Dag 6 · Praag",
-            "tekst": "Auto, boot, trein, vliegtuig. En de fiets",
-            "halte": 9
-          }
-        ]
-      }
-    },
-    {
       "title": "Hunted (+ VIPS)",
       "tvAantal": 2,
       "brand": "AVROTROS · NPO 1",
@@ -1200,7 +954,6 @@
   },
   "heroSubAccent": "sterk in beeld.",
   "recent": [
-    "Waar de F*ck is Stuk?",
     "Het Vloerenhof",
     "Channely",
     "Victoria '28",
@@ -1274,29 +1027,13 @@
     ]
   },
   "nieuwste": {
-    "project": "Waar de F*ck is Stuk?",
-    "label": "Nieuwste project",
-    "text": "Zes dagen achter StukTV aan met Michella Kox en Sjorleone. Zij speelden het spel, ik regelde de rest. En een beetje sfeer.",
+    "project": "Het Jachtseizoen: Most Wanted",
+    "label": "Videoland · StukTV",
+    "text": "Team StukTV jaagt op bekende Nederlanders die met een voorsprong het land door vluchten. Als producer trok ik samen met Maan de Steenwinkel door het land tijdens de jacht.",
     "photos": [
-      "/images/stuk/team.jpg",
-      "/images/stuk/watertaxi.jpg",
-      "/images/stuk/overstap.jpg",
-      "/images/stuk/ijsje.jpg"
+      "/images/bts/jachtseizoen-1.jpg"
     ],
-    "facts": [
-      {
-        "getal": "6",
-        "label": "dagen"
-      },
-      {
-        "getal": "5",
-        "label": "landen"
-      },
-      {
-        "getal": "4750",
-        "label": "kilometer"
-      }
-    ]
+    "facts": []
   },
   "kanten": {
     "label": "Uitgelicht",
@@ -1349,14 +1086,5 @@
       }
     ]
   },
-  "clips": {
-    "/images/stuk/dusseldorf-bus.jpg": "/videos/stuk/dusseldorf-bus.mp4",
-    "/images/stuk/eindhoven-draaien.jpg": "/videos/stuk/eindhoven-draaien.mp4",
-    "/images/stuk/eindhoven-koffer.jpg": "/videos/stuk/eindhoven-koffer.mp4",
-    "/images/stuk/florence-koffer.jpg": "/videos/stuk/florence-koffer.mp4",
-    "/images/stuk/florence-raam.jpg": "/videos/stuk/florence-raam.mp4",
-    "/images/stuk/praag-vliegveld.jpg": "/videos/stuk/praag-vliegveld.mp4",
-    "/images/stuk/start-utrecht.jpg": "/videos/stuk/start-utrecht.mp4",
-    "/images/stuk/venetie-filmen.jpg": "/videos/stuk/venetie-filmen.mp4"
-  }
+  "clips": {}
 }

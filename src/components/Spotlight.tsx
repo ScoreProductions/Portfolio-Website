@@ -45,10 +45,10 @@ const cards: Card[] = [
     title: n.project,
     text: n.text,
     photo: n.photos[0],
-    alt: "Max met Michella Kox, Sjorleone en de crew op de Karelsbrug in Praag",
-    position: "50% 60%",
-    facts: n.facts,
-    link: "Bekijk de hele reis",
+    alt: `Max met de crew van ${n.project}`,
+    position: "50% 35%",
+    facts: n.facts as Card["facts"],
+    link: "Bekijk het project",
     strip: n.photos.slice(1).map((src) => ({ src })),
   },
   {
@@ -85,10 +85,10 @@ export default function Spotlight() {
             <h3 className="font-display text-4xl leading-[0.95] md:text-5xl">{k.items[i].kop}</h3>
             <p className="mb-6 mt-2 text-lg leading-snug text-muted">{k.items[i].tekst}</p>
             <Link id={c.id} href={`/projecten/${slugify(c.project)}`} data-cursor="Bekijk" className={`group flex grow flex-col overflow-hidden rounded-3xl text-white ${c.color}`}>
-              <span className="relative block aspect-[4/3] overflow-hidden xl:aspect-[3/2]">
+              <span className={`relative block aspect-[4/3] overflow-hidden xl:aspect-[3/2] ${c.strip.length ? "" : "grow"}`}>
                 <Image src={c.photo} alt={c.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-105" style={{ objectPosition: c.position }} />
               </span>
-              <span className="flex grow flex-col p-5 md:p-8">
+              <span className={`flex flex-col p-5 md:p-8 ${c.strip.length ? "grow" : ""}`}>
                 <span className="text-xs font-semibold uppercase tracking-[0.25em] text-white/80">{c.label}</span>
                 <span className="font-display mt-2 block text-4xl leading-[0.95] md:text-5xl">
                   {c.title} {c.accent && <span className="block">{c.accent}</span>}
@@ -107,6 +107,7 @@ export default function Spotlight() {
                 </span>
               </span>
               {/* Photos: three upright ones. Videos: the upright one in the middle with the wide ones around it, so nothing gets cut off. */}
+              {!!c.strip.length && (
               <span className={`grid aspect-[2.34] gap-1 ${c.strip[0]?.title ? "grid-flow-dense grid-cols-[0.889fr_0.5625fr_0.889fr] grid-rows-2" : "grid-cols-3"}`}>
                 {c.strip.map((s) => (
                   <span key={s.src} className={`relative overflow-hidden ${s.vertical ? "col-start-2 row-span-2 row-start-1" : ""}`}>
@@ -117,6 +118,7 @@ export default function Spotlight() {
                   </span>
                 ))}
               </span>
+              )}
             </Link>
           </Reveal>
         ))}
