@@ -214,6 +214,130 @@
       "nietOpHome": true
     },
     {
+      "title": "Waar de F*ck is Stuk?",
+      "brand": "Videoland · StukTV",
+      "roles": [
+        "Producer"
+      ],
+      "functie": "Producer (team Michella Kox & Sjorleone)",
+      "description": "Giel, Thomas en Stefan van StukTV verstoppen zich ergens in Europa. Acht bekende duo's gaan achter ze aan, met hulp van iedereen die thuis meekijkt en tips doorgeeft. Eigenlijk Het Jachtseizoen, maar dan andersom.\n\nIk ging als producer mee met Michella Kox en Sjorleone. Zes dagen, vijf landen en 4750 kilometer, tot en met de finale in Praag. Een supergaaf avontuur.",
+      "video": "https://youtu.be/SFuAm_bWpSk",
+      "preview": "",
+      "thumbnail": "/images/stuk/team.jpg",
+      "tv": true,
+      "jaar": "2026",
+      "via": "Signal.Stream",
+      "timeline": [
+        {
+          "label": "Seizoen 2",
+          "date": "Producer · 2026"
+        }
+      ],
+      "kijk": {
+        "label": "Videoland",
+        "url": "https://www.videoland.com"
+      },
+      "slideshowLabel": "De reis in beeld",
+      "slideshow": [
+        {
+          "photo": "/images/stuk/oldtimer.jpg",
+          "plek": "Dag 1 · Nederland",
+          "tekst": "Vertrek in stijl"
+        },
+        {
+          "photo": "/images/stuk/vliegveld.jpg",
+          "plek": "Dag 1 · Düsseldorf",
+          "tekst": "Op naar de eerste vlucht"
+        },
+        {
+          "photo": "/images/stuk/overstap.jpg",
+          "plek": "Dag 1 · Frankfurt",
+          "tekst": "Overstappen naar Venetië"
+        },
+        {
+          "photo": "/images/stuk/san-marco.jpg",
+          "plek": "Dag 2 · Venetië",
+          "tekst": "Vroeg op, dan heb je het plein voor jezelf"
+        },
+        {
+          "photo": "/images/stuk/gondels.jpg",
+          "plek": "Dag 2 · Venetië",
+          "tekst": "Even zitten aan het water"
+        },
+        {
+          "photo": "/images/stuk/watertaxi.jpg",
+          "plek": "Dag 2 · Venetië",
+          "tekst": "Taxi geregeld. Wel een boot"
+        },
+        {
+          "photo": "/images/stuk/florence.jpg",
+          "plek": "Dag 2 · Florence",
+          "tekst": "Zelfde dag, volgende stad"
+        },
+        {
+          "photo": "/images/stuk/eindhoven.jpg",
+          "plek": "Dag 4 · Eindhoven",
+          "tekst": "Draaien in het Philips Stadion"
+        },
+        {
+          "photo": "/images/stuk/busje.jpg",
+          "plek": "Dag 5 · Duitsland",
+          "tekst": "Met z'n allen in het busje"
+        },
+        {
+          "photo": "/images/stuk/praag-auto.jpg",
+          "plek": "Dag 5 · Praag",
+          "tekst": "Geland, en door"
+        },
+        {
+          "photo": "/images/stuk/praag-cameraman.jpg",
+          "plek": "Dag 6 · Praag",
+          "tekst": "De cameraman mag ook een keer op de foto"
+        },
+        {
+          "photo": "/images/stuk/karelsbrug.jpg",
+          "plek": "Dag 6 · Praag",
+          "tekst": "Draaien op de Karelsbrug"
+        },
+        {
+          "photo": "/images/stuk/fietsen.jpg",
+          "plek": "Dag 6 · Praag",
+          "tekst": "Auto, boot, trein, vliegtuig. En de fiets"
+        }
+      ],
+      "verhaal": [
+        {
+          "kop": "Alles behalve de camera",
+          "tekst": "De cameraman filmt, de verslaggever volgt het verhaal en Michella en Sjorleone spelen het spel. Alles waar zij op dat moment geen tijd voor hebben, regelde ik.\n\nVervoer, hotels, eten en drinken. De techniek die mee moest, de financiën onderweg, en 's avonds het beeld inladen en veilig wegzetten.",
+          "photos": [
+            "/images/stuk/lunch-vliegveld.jpg",
+            "/images/stuk/koffer.jpg",
+            "/images/stuk/lunch-venetie.jpg"
+          ]
+        },
+        {
+          "kop": "Over een uur vliegen",
+          "tekst": "Dit programma laat zich niet plannen. Komt er een goede tip binnen, dan wil je duo het liefst over een uur in de lucht zitten. Dan moet je snel schakelen: tickets, een taxi, een bed voor iedereen.\n\nZo word je 's ochtends wakker in Italië en lig je 's avonds weer in Nederland in bed.",
+          "photos": [
+            "/images/stuk/raampje.jpg",
+            "/images/stuk/frankfurt.jpg",
+            "/images/stuk/zonsopkomst.jpg"
+          ]
+        },
+        {
+          "kop": "En een beetje sfeer",
+          "tekst": "Zes dagen lang zit je met een klein team in een bubbel. Lange dagen, weinig slaap en steeds een andere stad. Dan helpt het als er iemand is die de boel vrolijk houdt.\n\nStond niet in de taakomschrijving, heb ik er gratis bij gedaan.",
+          "photos": [
+            "/images/stuk/team.jpg",
+            "/images/stuk/ijsje.jpg",
+            "/images/stuk/wijn.jpg",
+            "/images/stuk/praag-hotel.jpg"
+          ]
+        }
+      ],
+      "nietOpHome": true
+    },
+    {
       "title": "Hunted (+ VIPS)",
       "brand": "AVROTROS · NPO 1",
       "roles": [
@@ -279,7 +403,8 @@
       "photos": [
         "/images/bts/jachtseizoen-1.jpg",
         "/images/bts/jachtseizoen-2.jpg"
-      ]
+      ],
+      "via": "Signal.Stream"
     },
     {
       "title": "Dames in de Dop",
@@ -899,6 +1024,7 @@
   },
   "heroSubAccent": "sterk in beeld.",
   "recent": [
+    "Waar de F*ck is Stuk?",
     "Het Vloerenhof",
     "Channely",
     "Victoria '28",
@@ -937,5 +1063,30 @@
       "Fotografie"
     ],
     "knop": "Plan een kennismaking"
+  },
+  "nieuwste": {
+    "project": "Waar de F*ck is Stuk?",
+    "label": "Nieuwste project",
+    "text": "Zes dagen achter StukTV aan, met Michella Kox en Sjorleone. Zij speelden het spel, ik regelde de rest: vervoer, hotels, eten, techniek, data en geld. En een beetje sfeer.",
+    "photos": [
+      "/images/stuk/team.jpg",
+      "/images/stuk/watertaxi.jpg",
+      "/images/stuk/overstap.jpg",
+      "/images/stuk/ijsje.jpg"
+    ],
+    "facts": [
+      {
+        "getal": "6",
+        "label": "dagen"
+      },
+      {
+        "getal": "5",
+        "label": "landen"
+      },
+      {
+        "getal": "4750",
+        "label": "kilometer"
+      }
+    ]
   }
 }

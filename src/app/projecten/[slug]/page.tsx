@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PhotoGallery from "@/components/PhotoGallery";
+import Slideshow from "@/components/Slideshow";
 import VideoSwitcher from "@/components/VideoSwitcher";
 import { LogoOrName } from "@/components/Portfolio";
 import { photoSizes } from "@/lib/photoSizes";
@@ -157,6 +158,10 @@ export default async function ProjectPage(props: PageProps<"/projecten/[slug]">)
           )}
         </dl>
       </div>
+
+      {!!p.slideshow?.length && (
+        <Slideshow label={p.slideshowLabel ?? "In beeld"} slides={p.slideshow} sizes={await photoSizes(p.slideshow.map((s) => s.photo))} />
+      )}
 
       {!!p.verhaal?.length && (
         <section className="mt-24 md:mt-32">

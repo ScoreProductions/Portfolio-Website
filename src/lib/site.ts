@@ -37,6 +37,9 @@ export type Project = {
   nietOpHome?: boolean;
   /** Story on the project page, told in chapters: heading, text and the photos that go with it. */
   verhaal?: { kop: string; tekst: string; photos?: string[] }[];
+  /** Route slideshow on the project page: photo, place and a short caption. */
+  slideshow?: { photo: string; plek: string; tekst: string }[];
+  slideshowLabel?: string;
   /** Highlighted call-out on the project page, aimed at businesses like this client. */
   uitgelicht?: { kop: string; tekst: string; knop?: string };
 };
