@@ -192,6 +192,26 @@ function ProjectTile({
   );
 }
 
+/** Big link to the project page, for projects that have more to tell than fits in the pop-up. */
+function StoryTeaser({ project, teaser }: { project: string; teaser: NonNullable<Project["teaser"]> }) {
+  return (
+    <Link href={`/projecten/${slugify(project)}`} className="group mb-7 block overflow-hidden rounded-2xl bg-accent text-white">
+      <span className="grid grid-cols-3 gap-0.5">
+        {teaser.photos.map((src) => (
+          <span key={src} className="relative aspect-[3/4] overflow-hidden">
+            <Image src={src} alt="" fill sizes="(min-width: 768px) 140px, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+          </span>
+        ))}
+      </span>
+      <span className="block p-5">
+        <span className="font-display block text-3xl leading-[0.95]">{teaser.kop}</span>
+        <span className="mt-2 block leading-snug text-white/90">{teaser.tekst}</span>
+        <span className="mt-4 inline-block rounded-full bg-white px-5 py-2.5 font-semibold text-accent transition-transform duration-300 group-hover:scale-105">Bekijk het hele verhaal →</span>
+      </span>
+    </Link>
+  );
+}
+
 function modalContent(p: Project, n: number, setN: (n: number) => void): ModalContent {
   const v = projectVariant(p, n);
   // Photography-only projects show their photos in the main panel and step through them like videos.
@@ -204,13 +224,16 @@ function modalContent(p: Project, n: number, setN: (n: number) => void): ModalCo
     vertical: isVertical(v),
     meta: (
       <>
+        {p.teaser && <StoryTeaser project={p.title} teaser={p.teaser} />}
         {projectMeta({ ...v, photos: undefined })}
         <div className="mt-6 empty:hidden">
           <ProjectReview project={p.title} />
         </div>
-        <Link href={`/projecten/${slugify(p.title)}`} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline">
-          Bekijk projectpagina →
-        </Link>
+        {!p.teaser && (
+          <Link href={`/projecten/${slugify(p.title)}`} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline">
+            Bekijk projectpagina →
+          </Link>
+        )}
       </>
     ),
     nav: count > 1 ? { index: n, count, go: (d) => setN((n + d + count) % count) } : undefined,

@@ -44,6 +44,8 @@ export type Project = {
   verhaal?: { kop: string; tekst: string; photos?: string[] }[];
   /** Trip on the project page: a map with stops, and photos that each belong to a stop (`halte` = index in `haltes`). */
   reis?: { label: string; haltes: Halte[]; slides: { photo: string; plek: string; tekst: string; halte: number }[] };
+  /** Invitation at the top of the pop-up for projects with a full story on their page: three upright photos and one line. */
+  teaser?: { kop: string; tekst: string; photos: string[] };
   /** Highlighted call-out on the project page, aimed at businesses like this client. */
   uitgelicht?: { kop: string; tekst: string; knop?: string };
 };

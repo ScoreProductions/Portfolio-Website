@@ -219,7 +219,16 @@
         "/images/vloerenhof/bus.jpg",
         "/images/vloerenhof/bus-veld.jpg"
       ],
-      "nietOpHome": true
+      "nietOpHome": true,
+      "teaser": {
+        "kop": "Achter de schermen",
+        "tekst": "Vier dagen mee op de bouwplaats en in de showroom, met alle foto's erbij.",
+        "photos": [
+          "/images/vloerenhof/proces-zakken.jpg",
+          "/images/vloerenhof/proces-mengen.jpg",
+          "/images/vloerenhof/team-bus.jpg"
+        ]
+      }
     },
     {
       "title": "Channely",
@@ -509,6 +518,15 @@
             "tekst": "Auto, boot, trein, vliegtuig. En nu ook nog een fiets",
             "halte": 9
           }
+        ]
+      },
+      "teaser": {
+        "kop": "Achter de schermen",
+        "tekst": "De hele reis op de kaart, met foto's, video's en mijn verhaal.",
+        "photos": [
+          "/images/stuk/venetie-filmen.jpg",
+          "/images/stuk/praag-cameraman.jpg",
+          "/images/stuk/ijsje.jpg"
         ]
       }
     },
