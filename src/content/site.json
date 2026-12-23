@@ -25,14 +25,34 @@
         "sub": "Het Vloerenhof",
         "soort": "Bedrijven",
         "image": "/images/vloerenhof/proces-gieten.jpg",
-        "position": "35% 50%"
+        "position": "35% 50%",
+        "open": [
+          {
+            "src": "/images/vloerenhof/proces-gieten.jpg",
+            "ratio": 1.5
+          }
+        ]
       },
       {
         "title": "Social video",
-        "sub": "Tastory",
+        "sub": "Tastory, Wilminktheater en Channely",
         "soort": "Social",
         "image": "https://i.ytimg.com/vi/n7aMtF_wP40/oardefault.jpg",
-        "position": "50% 45%"
+        "position": "50% 45%",
+        "open": [
+          {
+            "src": "https://i.ytimg.com/vi/n7aMtF_wP40/oardefault.jpg",
+            "ratio": 0.5625
+          },
+          {
+            "src": "https://i.ytimg.com/vi/bPTN79KO9l8/oar3.jpg",
+            "ratio": 0.5625
+          },
+          {
+            "src": "https://i.ytimg.com/vi/frb6c-4Kjpc/oardefault.jpg",
+            "ratio": 0.5625
+          }
+        ]
       },
       {
         "title": "Documentaire & film",
@@ -40,21 +60,47 @@
         "soort": "Documentaire & film",
         "image": "https://i.ytimg.com/vi/NWDdLRMljeM/maxresdefault.jpg",
         "position": "22% 50%",
-        "letterbox": true
+        "letterbox": true,
+        "open": [
+          {
+            "src": "https://i.ytimg.com/vi/NWDdLRMljeM/maxresdefault.jpg",
+            "ratio": 1.6
+          }
+        ]
       },
       {
         "title": "Fotografie",
         "sub": "Vibe Sound & Vision",
         "soort": "Fotografie",
         "image": "/images/vibe/5.jpg",
-        "position": "50% 20%"
+        "position": "50% 20%",
+        "open": [
+          {
+            "src": "/images/vibe/5.jpg",
+            "ratio": 0.668
+          },
+          {
+            "src": "/images/vibe/3.jpg",
+            "ratio": 0.668
+          }
+        ]
       },
       {
         "title": "Tv-⁠productie",
-        "sub": "Te Land, ter Zee en in de Lucht",
+        "sub": "Te Land, ter Zee en in de Lucht en Het Jachtseizoen",
         "soort": "TV",
         "image": "/images/bts/te-land-2.jpg",
-        "position": "50% 30%"
+        "position": "50% 30%",
+        "open": [
+          {
+            "src": "/images/bts/te-land-2.jpg",
+            "ratio": 0.5625
+          },
+          {
+            "src": "/images/bts/jachtseizoen-2.jpg",
+            "ratio": 0.75
+          }
+        ]
       }
     ]
   },
@@ -344,8 +390,7 @@
             "/images/stuk/praag-hotel.jpg"
           ]
         }
-      ],
-      "nietOpHome": true
+      ]
     },
     {
       "title": "Hunted (+ VIPS)",
@@ -452,6 +497,33 @@
         "/images/bts/te-land-1.jpg",
         "/images/bts/te-land-2.jpg"
       ]
+    },
+    {
+      "title": "Dames in de Dop",
+      "brand": "Prime Video",
+      "roles": [
+        "Producer"
+      ],
+      "soort": [
+        "TV"
+      ],
+      "functie": "Productieassistent",
+      "description": "Negen eigenzinnige vrouwen krijgen een stoomcursus etiquette, stijl en omgangsvormen, gepresenteerd door Robbert Rodenburg.\n\nTijdens deze productie was ik productieassistent en stond ik de hele draaiperiode op de set. Mijn werkzaamheden: ondersteunen waar nodig, props regelen en alles oppakken wat er verder op zo'n set langskomt.",
+      "video": "https://youtu.be/39f6nPRB1DQ",
+      "preview": "",
+      "thumbnail": "/images/tv/dames-in-de-dop-s1.jpg",
+      "tv": true,
+      "jaar": "2024",
+      "timeline": [
+        {
+          "label": "Seizoen 1",
+          "date": "Productieassistent · 2024"
+        }
+      ],
+      "kijk": {
+        "label": "Prime Video",
+        "url": "https://www.primevideo.com/-/nl/detail/0TWRXZ5VTRHNLEF85M7O1D2E8Y"
+      }
     },
     {
       "title": "Wilminktheater",
@@ -589,33 +661,6 @@
       "video": "https://youtu.be/vFqGCO9bEPI",
       "preview": "",
       "thumbnail": "/images/work/het-kippenhok.jpg"
-    },
-    {
-      "title": "Dames in de Dop",
-      "brand": "Prime Video",
-      "roles": [
-        "Producer"
-      ],
-      "soort": [
-        "TV"
-      ],
-      "functie": "Productieassistent",
-      "description": "Negen eigenzinnige vrouwen krijgen een stoomcursus etiquette, stijl en omgangsvormen, gepresenteerd door Robbert Rodenburg.\n\nTijdens deze productie was ik productieassistent en stond ik de hele draaiperiode op de set. Mijn werkzaamheden: ondersteunen waar nodig, props regelen en alles oppakken wat er verder op zo'n set langskomt.",
-      "video": "https://youtu.be/39f6nPRB1DQ",
-      "preview": "",
-      "thumbnail": "/images/tv/dames-in-de-dop-s1.jpg",
-      "tv": true,
-      "jaar": "2024",
-      "timeline": [
-        {
-          "label": "Seizoen 1",
-          "date": "Productieassistent · 2024"
-        }
-      ],
-      "kijk": {
-        "label": "Prime Video",
-        "url": "https://www.primevideo.com/-/nl/detail/0TWRXZ5VTRHNLEF85M7O1D2E8Y"
-      }
     },
     {
       "title": "Renee Rose",
