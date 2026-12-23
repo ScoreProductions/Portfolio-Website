@@ -4,8 +4,9 @@ import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { brandLogo, clientLogo, isVertical, projectVariant, FILTER_EVENT, site, slugify, soorten, youtubePreviewUrl, youtubeThumb, type Project } from "@/lib/site";
+import { brandLogo, clientLogo, isVertical, projectVariant, reviewOf, FILTER_EVENT, site, slugify, soorten, youtubePreviewUrl, youtubeThumb, type Project } from "@/lib/site";
 import { Corners, PlayButton } from "./Frame";
+import { ProjectReview, Stars } from "./Reviews";
 import SectionHeader from "./SectionHeader";
 import VideoModal, { type ModalContent } from "./VideoModal";
 
@@ -86,6 +87,11 @@ export function ProjectCard({
       </div>
       <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-black/5 transition-opacity duration-500 group-hover:opacity-80" />
       <Corners />
+      {reviewOf(project.title) && (
+        <span className="absolute right-3 top-3 z-10 flex items-center rounded-full bg-black/60 px-2.5 py-1.5 backdrop-blur-md md:right-5 md:top-5">
+          <Stars className="h-3 w-3 md:h-4 md:w-4" />
+        </span>
+      )}
       {project.binnenkort && (
         <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-white/40 bg-white/10 px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.2em] backdrop-blur-md md:text-xs">Binnenkort online</span>
       )}
@@ -199,6 +205,9 @@ function modalContent(p: Project, n: number, setN: (n: number) => void): ModalCo
     meta: (
       <>
         {projectMeta({ ...v, photos: undefined })}
+        <div className="mt-6 empty:hidden">
+          <ProjectReview project={p.title} />
+        </div>
         <Link href={`/projecten/${slugify(p.title)}`} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-accent underline-offset-4 hover:underline">
           Bekijk projectpagina →
         </Link>

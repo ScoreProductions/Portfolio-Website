@@ -4,6 +4,7 @@ import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion"
 import { useEffect, useRef, useState } from "react";
 import { embedUrl, site, youtubeBackgroundUrl } from "@/lib/site";
 import BackgroundVideo from "./BackgroundVideo";
+import { Stars } from "./Reviews";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -192,6 +193,10 @@ export default function Hero() {
           transition={{ delay: 2, duration: 1 }}
         >
           <RoleTimeline active={role} onSelect={setRole} />
+          <a href="#reviews" className="mt-7 inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-black/30 px-4 py-2 text-sm font-medium backdrop-blur-md transition-colors duration-300 hover:border-white md:mt-8">
+            <Stars />
+            {site.reviews.score} op Google
+          </a>
         </motion.div>
       </motion.div>
 

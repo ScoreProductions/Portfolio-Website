@@ -57,7 +57,16 @@ export function projectVariant(p: Project, n: number): Project & { subtitle?: st
   return item.binnenkort ? { ...v, video: "", preview: "", thumbnail: "" } : v;
 }
 
-export const site = content as Omit<typeof content, "projects" | "recent"> & { projects: Project[]; recent: string[] };
+/** Google review; `project` ties it to a project so it also shows on that tile and page. */
+export type Review = { naam: string; tekst: string; bedrijf?: string; project?: string };
+
+export const site = content as Omit<typeof content, "projects" | "recent" | "reviews"> & {
+  projects: Project[];
+  recent: string[];
+  reviews: { score: string; aantal: number; link: string; items: Review[] };
+};
+
+export const reviewOf = (project: string) => site.reviews.items.find((r) => r.project === project);
 
 /** Portfolio filters: what a client is looking for, instead of Max' role. */
 export const soorten = ["Bedrijven", "Social", "Documentaire & film", "Fotografie", "TV"];

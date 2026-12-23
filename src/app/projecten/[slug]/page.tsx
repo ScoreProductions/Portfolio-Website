@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PhotoGallery from "@/components/PhotoGallery";
+import { ProjectReview } from "@/components/Reviews";
 import Slideshow from "@/components/Slideshow";
 import VideoSwitcher from "@/components/VideoSwitcher";
 import { LogoOrName } from "@/components/Portfolio";
@@ -158,6 +159,8 @@ export default async function ProjectPage(props: PageProps<"/projecten/[slug]">)
           )}
         </dl>
       </div>
+
+      <ProjectReview project={p.title} large />
 
       {!!p.slideshow?.length && (
         <Slideshow label={p.slideshowLabel ?? "In beeld"} slides={p.slideshow} sizes={await photoSizes(p.slideshow.map((s) => s.photo))} />

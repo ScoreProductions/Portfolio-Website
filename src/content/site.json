@@ -373,7 +373,7 @@
         },
         {
           "kop": "Over een uur vliegen",
-          "tekst": "Dit programma laat zich niet plannen. Komt er een goede tip binnen, dan wil je duo het liefst over een uur in de lucht zitten. Dan moet je snel schakelen: tickets, een taxi, een bed voor iedereen.\n\nZo word je 's ochtends wakker in Italië en lig je 's avonds weer in Nederland in bed.",
+          "tekst": "Dit programma laat zich niet plannen. Komt er een goede tip binnen, dan wil je duo het liefst over een uur in de lucht zitten. Dan moet je snel schakelen: tickets, een taxi, een bed voor iedereen.\n\nZo word je 's ochtends wakker in Florence, land je in Brussel en lig je 's avonds in Nederland in bed. Tel Duitsland en Tsjechië erbij op en je hebt vijf landen in zes dagen.",
           "photos": [
             "/images/stuk/raampje.jpg",
             "/images/stuk/frankfurt.jpg",
@@ -834,8 +834,8 @@
       "soort": [
         "Bedrijven"
       ],
-      "functie": "Productie & camera",
-      "description": "Salesvideo voor Brandeniers, in samenwerking met Frameworks. De video wordt ingezet om nieuwe klanten te werven.\n\nMijn rol was producer. Ik zorgde onder meer voor de figuratie en de locaties.",
+      "functie": "Producer",
+      "description": "Salesvideo voor Brandeniers, in samenwerking met Frameworks. De video wordt ingezet om nieuwe klanten te werven.\n\nIk was de producer. Ik regelde onder meer de figuratie en de locaties.",
       "video": "https://youtu.be/9GVEvFcduiM",
       "preview": "",
       "thumbnail": "",
@@ -845,8 +845,8 @@
           "title": "Salesvideo",
           "video": "https://youtu.be/9GVEvFcduiM",
           "thumbnail": "",
-          "functie": "Productie",
-          "description": "Salesvideo voor Brandeniers, in samenwerking met Frameworks. De video wordt ingezet om nieuwe klanten te werven.\n\nMijn rol was producer. Ik zorgde onder meer voor de figuratie en de locaties."
+          "functie": "Producer",
+          "description": "Salesvideo voor Brandeniers, in samenwerking met Frameworks. De video wordt ingezet om nieuwe klanten te werven.\n\nIk was de producer. Ik regelde onder meer de figuratie en de locaties."
         }
       ],
       "credits": [
@@ -1189,6 +1189,37 @@
       {
         "kop": "Voor bedrijven",
         "tekst": "Ik maak het hele verhaal: idee, camera, montage en foto's."
+      }
+    ]
+  },
+  "reviews": {
+    "score": "5,0",
+    "aantal": 5,
+    "link": "https://www.google.com/maps?cid=6110595728406109724&hl=nl",
+    "items": [
+      {
+        "naam": "Fallon Rillmann",
+        "bedrijf": "Tastory",
+        "project": "Tastory",
+        "tekst": "Max is een gedreven en bevlogen videograaf met aanstekelijke enthousiasme. Hij is conceptueel sterk, let op details en is kritisch op de kwaliteit van oplevering. Voor onze reeks ‘Taste Stories’ filmen wij op locatie van het restaurant. Met Max achter de camera voelt de restauranthouder zich comfortabel voor de camera. Precies wat wij nodig hebben om een restaurantverhaal tot leven te brengen!"
+      },
+      {
+        "naam": "Riley Vermeulen",
+        "bedrijf": "Vibe Sound & Vision",
+        "project": "Vibe Sound & Vision",
+        "tekst": "Ik heb ondertussen een aantal keren met Max samengewerkt om professionele beelden te krijgen van onze diensten. Hij denkt erg goed mee, weet de juiste zaken in beeld te brengen en de beelden worden altijd netjes opgeleverd.\n\nWij raden Max aan!"
+      },
+      {
+        "naam": "Annabel Bik",
+        "tekst": "Heel fijn om met Max samen te werken! Inmiddels hebben we voor verschillende projecten samengewerkt en dat verloopt iedere keer heel soepel.\n\nMax denkt goed mee tijdens het hele proces, communiceert prettig en schakelt snel. Ook de nabewerking verloopt erg fijn. Feedback geven is eenvoudig via het programma waarmee hij werkt, waardoor aanpassingen snel en overzichtelijk verwerkt kunnen worden.\n\nEen fijne samenwerking van begin tot eind. Zeker een aanrader!"
+      },
+      {
+        "naam": "Dirck Mulder",
+        "tekst": "Score Productions heeft ons echt uitzonderlijk geholpen met de productie van onze video’s. Voor toekomstige producties komen we zeker terug!"
+      },
+      {
+        "naam": "Merijn Snippert",
+        "tekst": "Super partij! Max heeft heel wat video producties voor ons gedaan. Aan iedereen aan te raden"
       }
     ]
   }

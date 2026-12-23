@@ -86,3 +86,18 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Google reviews drifting by on the homepage. */
+.reviews-track {
+  animation: reviews-drift 60s linear infinite;
+}
+.reviews-track:hover,
+.reviews-track:focus-within {
+  animation-play-state: paused;
+}
+@keyframes reviews-drift {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reviews-track { animation: none; }
+}
