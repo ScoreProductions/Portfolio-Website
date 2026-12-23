@@ -72,8 +72,8 @@ export default function Slideshow({ label, slides, sizes }: { label: string; sli
         className="-mx-5 mt-6 flex snap-x scroll-px-5 gap-3 overflow-x-auto px-5 pb-2 [scrollbar-width:none] md:mx-0 md:scroll-px-0 md:gap-5 md:px-0 [&::-webkit-scrollbar]:hidden"
       >
         {slides.map((s, i) => (
-          <li key={s.photo} className="shrink-0 snap-start" style={{ width: `calc(clamp(360px, 60svh, 540px) * ${sizes[i].w / sizes[i].h})` }}>
-            <div className="relative h-[clamp(360px,60svh,540px)] overflow-hidden rounded-2xl bg-line md:rounded-3xl">
+          <li key={s.photo} className="shrink-0 snap-start" style={{ width: `calc(clamp(320px, min(60svh, 105vw), 540px) * ${sizes[i].w / sizes[i].h})` }}>
+            <div className="relative h-[clamp(320px,min(60svh,105vw),540px)] overflow-hidden rounded-2xl bg-line md:rounded-3xl">
               <Image src={s.photo} alt={`${s.plek}: ${s.tekst}`} fill sizes="410px" className="object-cover" />
             </div>
             <p className="mt-4 text-xs font-semibold uppercase tracking-[0.15em] text-accent">{s.plek}</p>
